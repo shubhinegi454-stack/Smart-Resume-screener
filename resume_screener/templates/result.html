@@ -1,0 +1,116 @@
+{% extends "base.html" %}
+{% set active = 'report' %}
+{% block title %}Match report{% endblock %}
+{% block topbar %}<label class="search"><svg class="i"><use href="#i-search"/></svg><input type="text" id="top-search" placeholder="Search openings" aria-label="Search openings"></label><span class="grow"></span>{% endblock %}
+{% block body %}
+{% set s = res.stars %}
+{% set sk = res.skill %}
+{% set vclass = 'strong' if s >= 8 else 'good' if s >= 6 else 'partial' if s >= 4 else 'weak' %}
+{% set vtext = 'Strong match' if s >= 8 else 'Good match' if s >= 6 else 'Partial match' if s >= 4 else 'Weak match' %}
+{% set no_jd = (not jd.required_skills) and (not jd.preferred_skills) %}
+{% set matched = sk.matched_required + sk.matched_preferred %}
+
+<div class="report-head">
+  <div><h1>{{ name }}</h1>
+    <div class="meta"><span class="chip">{{ title }}</span><span class="chip plain">The name is shown for display only. It was never used in scoring.</span></div></div>
+  <div class="actions"><button class="btn ghost small" id="print-btn" type="button"><svg class="i"><use href="#i-download"/></svg>Download report</button><a class="btn small" href="/"><svg class="i"><use href="#i-plus"/></svg>New check</a></div>
+</div>
+
+{% if no_jd %}
+<div class="notice"><svg class="i"><use href="#i-alert"/></svg><div><b>Treat this score with care.</b> No skills were recognised in the job description, so the score rests on meaning similarity alone. Add a Requirements section that names skills such as Python, SQL or Git, and check again.</div></div>
+{% endif %}
+
+<div class="res-grid">
+  <section class="card score-card c4">
+    <h2>Match score</h2>
+    <svg class="donut" viewBox="0 0 200 200" role="img" aria-label="Match score {{ s }} out of 10">
+      <circle class="track" fill="none" stroke="#F0EDFF" stroke-width="16" cx="100" cy="100" r="70"/>
+      <circle class="prog" fill="none" stroke="#6D4AFF" stroke-width="16" stroke-linecap="round" cx="100" cy="100" r="70" transform="rotate(-90 100 100)" stroke-dasharray="439.82 439.82" stroke-dashoffset="{{ (439.82 * (1 - s / 10)) | round(2) }}"/>
+      <text class="num" fill="currentColor" text-anchor="middle" font-size="44" font-weight="700" x="100" y="108" data-count="{{ s }}">{{ s }}</text>
+      <text class="of" fill="currentColor" fill-opacity=".65" text-anchor="middle" font-size="14" x="100" y="132">out of 10</text>
+    </svg>
+    <span class="badge {{ vclass }}">{{ vtext }}</span>
+    <p class="hint" style="margin:12px 0 0">{{ res.explanation.strengths|length }} strength(s), {{ res.explanation.gaps|length }} gap(s) and {{ res.flags|length }} flag(s) to review.</p>
+  </section>
+
+  <section class="card c8">
+    <h2>Score breakdown</h2>
+    {% for label, key, w, why in [("Skill match","skill","50%","No skills were recognised in the job description."),("Requirements","requirement","20%","The job description named no experience or degree requirement."),("Semantic match","semantic","30%","Not available.")] %}
+      {% set v = res.components[key] %}{% set pct = ((v or 0) * 100) | round | int %}
+      <div class="row"><span class="lab">{{ label }}<small>counts for {{ w }}</small></span>
+        <div class="bar" role="img" aria-label="{{ label }} {{ pct }} percent"><i data-w="{{ pct }}" style="width: {{ pct }}%"></i></div>
+        {% if v is not none %}<span class="val">{{ pct }}%</span>{% else %}<span class="val na" title="{{ why }}">n/a</span>{% endif %}</div>
+    {% endfor %}
+    <p class="hint">Semantic similarity used the <b>{{ res.semantic.backend }}</b> method (raw cosine {{ res.semantic.cosine }}).</p>
+    <details class="how"><summary>How this score is calculated</summary>
+      <p><b>Skill match</b> is the share of the job's skills found in the resume. A required skill counts fully and a preferred skill counts 0.4. <b>Requirements</b> checks years of experience, degree level and field of study. <b>Semantic match</b> compares the meaning of the two texts with a language model. The three are combined using the weights shown and turned into stars with 1 + 9 × score. If one is not available, its weight is shared among the others.</p>
+    </details>
+  </section>
+
+  <section class="card c6">
+    <h2>Feedback</h2>
+    <div class="feed">
+      {% for x in res.explanation.strengths %}<div class="fi ok"><span class="dot"><svg class="i"><use href="#i-check"/></svg></span><span>{{ x }}</span></div>{% endfor %}
+      {% for x in res.explanation.gaps %}<div class="fi gap"><span class="dot"><svg class="i"><use href="#i-alert"/></svg></span><span>{{ x }}</span></div>{% endfor %}
+      {% if not res.explanation.strengths and not res.explanation.gaps %}<p class="hint">Nothing to report for this job description.</p>{% endif %}
+    </div>
+  </section>
+
+  <section class="card c6">
+    <h2>Skills against the job</h2>
+    <div class="sk2">
+      <div class="skbox red"><h3>Missing skills ({{ sk.missing_required|length + sk.missing_preferred|length }})</h3>
+        <ul>{% for x in sk.missing_required %}<li><svg class="i"><use href="#i-x"/></svg>{{ x }}</li>{% endfor %}
+        {% for x in sk.missing_preferred %}<li><svg class="i"><use href="#i-x"/></svg>{{ x }} <small>preferred</small></li>{% endfor %}
+        {% if not sk.missing_required and not sk.missing_preferred %}<li><small>Nothing missing.</small></li>{% endif %}</ul></div>
+      <div class="skbox green"><h3>Matched skills ({{ matched|length }})</h3>
+        <ul>{% for x in matched %}<li><svg class="i"><use href="#i-check"/></svg>{{ x }}</li>{% else %}<li><small>No matches yet.</small></li>{% endfor %}</ul></div>
+    </div>
+  </section>
+
+  <section class="card c6">
+    <h2>Skills found in the resume</h2>
+    <div style="margin-top:8px">{% for x in parsed.skills %}<span class="chip">{{ x }}</span>{% else %}<span class="hint">None recognised.</span>{% endfor %}</div>
+  </section>
+
+  <section class="card c6">
+    <h2>Missing high-value keywords</h2>
+    <div style="margin-top:8px">{% for x in sk.missing_required %}<span class="chip miss">{{ x }}</span>{% endfor %}{% for x in sk.missing_preferred %}<span class="chip miss">{{ x }}</span>{% endfor %}
+    {% if not sk.missing_required and not sk.missing_preferred %}<span class="hint">None. The resume covers every skill the job lists.</span>{% endif %}</div>
+  </section>
+</div>
+
+<section class="card">
+  <div class="seg" role="tablist" aria-label="More details">
+    <button class="tab" role="tab" id="t1" aria-selected="true" aria-controls="p1" type="button">Flags to review<span class="count">{{ res.flags|length }}</span></button>
+    <button class="tab" role="tab" id="t2" aria-selected="false" aria-controls="p2" tabindex="-1" type="button">Suggested interview questions<span class="count">{{ res.questions|length }}</span></button>
+    <button class="tab" role="tab" id="t3" aria-selected="false" aria-controls="p3" tabindex="-1" type="button">Roles and openings</button>
+    <button class="tab" role="tab" id="t4" aria-selected="false" aria-controls="p4" tabindex="-1" type="button">What was read</button>
+  </div>
+
+  <div class="panel active" id="p1" role="tabpanel" aria-labelledby="t1" style="margin-top:16px">
+    <h2>Flags to review</h2>
+    <p class="hint">These are prompts to look closer, not accusations. Each one has an innocent explanation, and none of them changes the score.</p>
+    {% for f in res.flags %}<div class="flag"><svg class="i"><use href="#i-alert"/></svg><span>{{ f.message }}</span></div>{% else %}<p>No flags were raised.</p>{% endfor %}
+  </div>
+
+  <div class="panel" id="p2" role="tabpanel" aria-labelledby="t2" style="margin-top:16px">
+    <h2>Suggested interview questions</h2>
+    <p class="hint">Built from this candidate's gaps and flags. Tick a question off as you ask it.</p>
+    {% if res.questions %}
+    <ol class="q-list">{% for q in res.questions %}<li><label><input type="checkbox"><span>{{ q }}</span></label></li>{% endfor %}</ol>
+    <button class="btn ghost small" id="copy-q" type="button">Copy questions</button>
+    {% else %}<p class="hint">No questions were generated because no gaps or flags were found.</p>{% endif %}
+  </div>
+
+  <div class="panel" id="p3" role="tabpanel" aria-labelledby="t3" style="margin-top:16px">{% include "_recs.html" %}</div>
+
+  <div class="panel" id="p4" role="tabpanel" aria-labelledby="t4" style="margin-top:16px">
+    <h2>What was read</h2>
+    <p class="hint">Compare this with the originals. A missing skill usually means the skill list needs extending.</p>
+    <p><b>Required in the job description</b><br>{% for x in jd.required_skills %}<span class="chip">{{ x }}</span>{% else %}<span class="hint">None recognised.</span>{% endfor %}</p>
+    <p><b>Preferred in the job description</b><br>{% for x in jd.preferred_skills %}<span class="chip">{{ x }}</span>{% else %}<span class="hint">None recognised.</span>{% endfor %}</p>
+    <p class="hint">Removed before scoring: {{ removed.college_mentions }} college mention(s), {{ removed.emails }} email(s), {{ removed.urls }} link(s), {{ removed.personal_lines }} personal-detail line(s).</p>
+  </div>
+</section>
+{% endblock %}

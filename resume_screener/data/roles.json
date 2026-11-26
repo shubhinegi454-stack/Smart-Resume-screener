@@ -1,0 +1,979 @@
+{
+ "_note": "SAMPLE DATA. Companies and openings are fictional and generated for demonstration; they are not real job listings.",
+ "roles": [
+  {
+   "name": "Python Backend Developer",
+   "family": "Software Development",
+   "required_skills": [
+    "Python",
+    "SQL",
+    "REST API",
+    "Git"
+   ],
+   "preferred_skills": [
+    "Flask",
+    "Django",
+    "FastAPI",
+    "PostgreSQL",
+    "Docker"
+   ],
+   "min_years": 0,
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "description": "Builds server-side applications and APIs in Python and works with relational databases."
+  },
+  {
+   "name": "Java Backend Developer",
+   "family": "Software Development",
+   "required_skills": [
+    "Java",
+    "SQL",
+    "REST API",
+    "OOP",
+    "Git"
+   ],
+   "preferred_skills": [
+    "Spring Boot",
+    "MySQL",
+    "Docker",
+    "Data Structures",
+    "Kubernetes"
+   ],
+   "min_years": 0,
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "description": "Develops backend services in Java, usually with Spring Boot and a relational database."
+  },
+  {
+   "name": "Full Stack Developer",
+   "family": "Software Development",
+   "required_skills": [
+    "JavaScript",
+    "HTML",
+    "CSS",
+    "React",
+    "Node.js",
+    "REST API",
+    "Git"
+   ],
+   "preferred_skills": [
+    "TypeScript",
+    "MongoDB",
+    "SQL",
+    "Docker",
+    "AWS"
+   ],
+   "min_years": 0,
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "description": "Builds both the user interface and the server side of web applications."
+  },
+  {
+   "name": "Frontend Developer",
+   "family": "Software Development",
+   "required_skills": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "React",
+    "Git"
+   ],
+   "preferred_skills": [
+    "TypeScript",
+    "REST API",
+    "GitHub",
+    "Agile",
+    "Jira"
+   ],
+   "min_years": 0,
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "description": "Creates responsive user interfaces for web applications."
+  },
+  {
+   "name": "Node.js Backend Developer",
+   "family": "Software Development",
+   "required_skills": [
+    "Node.js",
+    "JavaScript",
+    "REST API",
+    "MongoDB",
+    "Git"
+   ],
+   "preferred_skills": [
+    "TypeScript",
+    "SQL",
+    "Docker",
+    "Redis",
+    "AWS"
+   ],
+   "min_years": 0,
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "description": "Builds APIs and services with Node.js and document databases."
+  },
+  {
+   "name": "PHP Web Developer",
+   "family": "Software Development",
+   "required_skills": [
+    "PHP",
+    "MySQL",
+    "HTML",
+    "CSS",
+    "JavaScript"
+   ],
+   "preferred_skills": [
+    "Git",
+    "REST API",
+    "Linux",
+    "SQL"
+   ],
+   "min_years": 0,
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "description": "Develops and maintains dynamic websites with PHP and MySQL."
+  },
+  {
+   "name": "C++ Software Engineer",
+   "family": "Software Development",
+   "required_skills": [
+    "C++",
+    "Data Structures",
+    "Algorithms",
+    "OOP",
+    "Git"
+   ],
+   "preferred_skills": [
+    "Linux",
+    "Python",
+    "SQL"
+   ],
+   "min_years": 0,
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "description": "Writes performance-sensitive software in C++."
+  },
+  {
+   "name": "C# Developer",
+   "family": "Software Development",
+   "required_skills": [
+    "C#",
+    "OOP",
+    "SQL",
+    "Git"
+   ],
+   "preferred_skills": [
+    "Azure",
+    "REST API",
+    "JavaScript",
+    "Agile"
+   ],
+   "min_years": 0,
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "description": "Builds business applications and services in C#."
+  },
+  {
+   "name": "Python API Developer",
+   "family": "Software Development",
+   "required_skills": [
+    "Python",
+    "FastAPI",
+    "REST API",
+    "SQL"
+   ],
+   "preferred_skills": [
+    "Flask",
+    "Docker",
+    "PostgreSQL",
+    "Redis",
+    "AWS"
+   ],
+   "min_years": 0,
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "description": "Designs and maintains REST APIs in Python."
+  },
+  {
+   "name": "Software Engineer (Generalist)",
+   "family": "Software Development",
+   "required_skills": [
+    "Data Structures",
+    "Algorithms",
+    "OOP",
+    "Git"
+   ],
+   "preferred_skills": [
+    "Python",
+    "Java",
+    "SQL",
+    "GitHub",
+    "Agile"
+   ],
+   "min_years": 0,
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "description": "Entry-level engineer who applies core computer science fundamentals across projects."
+  },
+  {
+   "name": "Data Analyst",
+   "family": "Data and Analytics",
+   "required_skills": [
+    "SQL",
+    "Excel",
+    "Python",
+    "Data Analysis",
+    "Data Visualization"
+   ],
+   "preferred_skills": [
+    "Pandas",
+    "NumPy",
+    "Matplotlib",
+    "Power BI",
+    "Statistics"
+   ],
+   "min_years": 0,
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "description": "Turns raw data into findings and dashboards that support business decisions."
+  },
+  {
+   "name": "Junior Data Analyst",
+   "family": "Data and Analytics",
+   "required_skills": [
+    "Excel",
+    "SQL",
+    "Data Analysis"
+   ],
+   "preferred_skills": [
+    "Power BI",
+    "Python",
+    "Data Cleaning",
+    "Statistics"
+   ],
+   "min_years": 0,
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "description": "Entry-level analyst who cleans data, builds reports and answers questions with SQL and Excel."
+  },
+  {
+   "name": "Business Intelligence Analyst",
+   "family": "Data and Analytics",
+   "required_skills": [
+    "SQL",
+    "Power BI",
+    "Data Visualization",
+    "Excel"
+   ],
+   "preferred_skills": [
+    "Tableau",
+    "Data Analysis",
+    "ETL",
+    "Statistics",
+    "Python"
+   ],
+   "min_years": 0,
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "description": "Builds dashboards and reports that track business performance."
+  },
+  {
+   "name": "Power BI Developer",
+   "family": "Data and Analytics",
+   "required_skills": [
+    "Power BI",
+    "SQL",
+    "Data Visualization",
+    "ETL"
+   ],
+   "preferred_skills": [
+    "Excel",
+    "Database Design",
+    "Python",
+    "Azure"
+   ],
+   "min_years": 0,
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "description": "Designs data models and Power BI reports for business teams."
+  },
+  {
+   "name": "Data Visualization Specialist",
+   "family": "Data and Analytics",
+   "required_skills": [
+    "Tableau",
+    "Power BI",
+    "Data Visualization",
+    "Data Analysis"
+   ],
+   "preferred_skills": [
+    "SQL",
+    "Excel",
+    "Python",
+    "Matplotlib",
+    "Statistics"
+   ],
+   "min_years": 0,
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "description": "Creates clear charts and interactive dashboards from analysed data."
+  },
+  {
+   "name": "Statistical Analyst",
+   "family": "Data and Analytics",
+   "required_skills": [
+    "Statistics",
+    "Data Analysis",
+    "Excel",
+    "Python"
+   ],
+   "preferred_skills": [
+    "Pandas",
+    "NumPy",
+    "Matplotlib",
+    "Data Visualization",
+    "SQL"
+   ],
+   "min_years": 0,
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "statistics"
+   ],
+   "description": "Applies statistical methods to measure, test and explain patterns in data."
+  },
+  {
+   "name": "Data Quality Analyst",
+   "family": "Data and Analytics",
+   "required_skills": [
+    "Data Cleaning",
+    "SQL",
+    "Excel",
+    "Data Analysis"
+   ],
+   "preferred_skills": [
+    "Python",
+    "Pandas",
+    "Power BI",
+    "ETL"
+   ],
+   "min_years": 0,
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "description": "Checks data for errors and inconsistencies and defines rules to keep it reliable."
+  },
+  {
+   "name": "Data Scientist",
+   "family": "Data Science",
+   "required_skills": [
+    "Python",
+    "Machine Learning",
+    "Statistics",
+    "Pandas",
+    "scikit-learn",
+    "SQL"
+   ],
+   "preferred_skills": [
+    "NumPy",
+    "Matplotlib",
+    "Deep Learning",
+    "Data Visualization",
+    "Spark"
+   ],
+   "min_years": 0,
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "description": "Builds predictive models and analyses to solve business problems."
+  },
+  {
+   "name": "Data Engineer",
+   "family": "Data Engineering",
+   "required_skills": [
+    "Python",
+    "SQL",
+    "ETL",
+    "Database Design"
+   ],
+   "preferred_skills": [
+    "Spark",
+    "Kafka",
+    "AWS",
+    "Docker",
+    "Linux"
+   ],
+   "min_years": 0,
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "description": "Builds and maintains the pipelines that move and prepare data for analysis."
+  },
+  {
+   "name": "Big Data Engineer",
+   "family": "Data Engineering",
+   "required_skills": [
+    "Spark",
+    "Hadoop",
+    "Python",
+    "SQL",
+    "ETL"
+   ],
+   "preferred_skills": [
+    "Kafka",
+    "AWS",
+    "Linux",
+    "Java",
+    "Docker"
+   ],
+   "min_years": 0,
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "description": "Processes very large datasets with distributed tools such as Spark and Hadoop."
+  },
+  {
+   "name": "ETL Developer",
+   "family": "Data Engineering",
+   "required_skills": [
+    "ETL",
+    "SQL",
+    "Database Design",
+    "Data Cleaning"
+   ],
+   "preferred_skills": [
+    "Python",
+    "PostgreSQL",
+    "MySQL",
+    "Excel",
+    "Azure"
+   ],
+   "min_years": 0,
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "description": "Designs jobs that extract, transform and load data between systems."
+  },
+  {
+   "name": "Database Developer",
+   "family": "Data Engineering",
+   "required_skills": [
+    "SQL",
+    "Database Design",
+    "MySQL",
+    "PostgreSQL"
+   ],
+   "preferred_skills": [
+    "MongoDB",
+    "Redis",
+    "SQLite",
+    "Python",
+    "ETL"
+   ],
+   "min_years": 0,
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "description": "Designs schemas and writes queries and procedures for relational databases."
+  },
+  {
+   "name": "NoSQL Database Engineer",
+   "family": "Data Engineering",
+   "required_skills": [
+    "MongoDB",
+    "NoSQL",
+    "SQL",
+    "Database Design"
+   ],
+   "preferred_skills": [
+    "Redis",
+    "Python",
+    "Linux",
+    "Docker"
+   ],
+   "min_years": 0,
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "description": "Designs and tunes document and key-value databases alongside relational ones."
+  },
+  {
+   "name": "Machine Learning Engineer",
+   "family": "AI and Machine Learning",
+   "required_skills": [
+    "Python",
+    "Machine Learning",
+    "scikit-learn",
+    "Pandas",
+    "NumPy",
+    "Git"
+   ],
+   "preferred_skills": [
+    "TensorFlow",
+    "PyTorch",
+    "Docker",
+    "AWS",
+    "Deep Learning"
+   ],
+   "min_years": 0,
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "description": "Trains, evaluates and ships machine learning models."
+  },
+  {
+   "name": "Junior ML Engineer",
+   "family": "AI and Machine Learning",
+   "required_skills": [
+    "Python",
+    "Machine Learning",
+    "Pandas",
+    "NumPy"
+   ],
+   "preferred_skills": [
+    "scikit-learn",
+    "Matplotlib",
+    "Statistics",
+    "Git",
+    "Deep Learning"
+   ],
+   "min_years": 0,
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "description": "Entry-level role supporting model building, data preparation and experiments."
+  },
+  {
+   "name": "Deep Learning Engineer",
+   "family": "AI and Machine Learning",
+   "required_skills": [
+    "Python",
+    "Deep Learning",
+    "TensorFlow",
+    "PyTorch",
+    "NumPy"
+   ],
+   "preferred_skills": [
+    "Computer Vision",
+    "NLP",
+    "Docker",
+    "Linux",
+    "Git"
+   ],
+   "min_years": 0,
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "description": "Builds and trains neural networks for vision, language or other tasks."
+  },
+  {
+   "name": "NLP Engineer",
+   "family": "AI and Machine Learning",
+   "required_skills": [
+    "Python",
+    "NLP",
+    "spaCy",
+    "Machine Learning"
+   ],
+   "preferred_skills": [
+    "Transformers",
+    "Hugging Face",
+    "PyTorch",
+    "Pandas",
+    "Git"
+   ],
+   "min_years": 0,
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "description": "Builds systems that read and understand text, such as classifiers and information extractors."
+  },
+  {
+   "name": "Computer Vision Engineer",
+   "family": "AI and Machine Learning",
+   "required_skills": [
+    "Python",
+    "Computer Vision",
+    "Deep Learning",
+    "PyTorch"
+   ],
+   "preferred_skills": [
+    "TensorFlow",
+    "NumPy",
+    "Docker",
+    "C++",
+    "Linux"
+   ],
+   "min_years": 0,
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "description": "Builds systems that understand images and video."
+  },
+  {
+   "name": "AI Engineer (Transformers)",
+   "family": "AI and Machine Learning",
+   "required_skills": [
+    "Python",
+    "Transformers",
+    "Hugging Face",
+    "PyTorch",
+    "NLP"
+   ],
+   "preferred_skills": [
+    "Deep Learning",
+    "Docker",
+    "REST API",
+    "FastAPI",
+    "AWS"
+   ],
+   "min_years": 0,
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "description": "Integrates pre-trained transformer models into applications and services."
+  },
+  {
+   "name": "MLOps Engineer",
+   "family": "AI and Machine Learning",
+   "required_skills": [
+    "Python",
+    "Docker",
+    "Kubernetes",
+    "Machine Learning",
+    "Git"
+   ],
+   "preferred_skills": [
+    "AWS",
+    "Azure",
+    "Linux",
+    "Kafka",
+    "scikit-learn"
+   ],
+   "min_years": 0,
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "description": "Automates the deployment, monitoring and retraining of machine learning models."
+  },
+  {
+   "name": "DevOps Engineer",
+   "family": "Cloud and DevOps",
+   "required_skills": [
+    "Docker",
+    "Kubernetes",
+    "Linux",
+    "Git",
+    "AWS"
+   ],
+   "preferred_skills": [
+    "Azure",
+    "GCP",
+    "Python",
+    "Agile"
+   ],
+   "min_years": 0,
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "description": "Automates building, testing and deploying software on cloud infrastructure."
+  },
+  {
+   "name": "AWS Cloud Engineer",
+   "family": "Cloud and DevOps",
+   "required_skills": [
+    "AWS",
+    "Linux",
+    "Python",
+    "Docker"
+   ],
+   "preferred_skills": [
+    "Kubernetes",
+    "Git",
+    "SQL",
+    "Redis"
+   ],
+   "min_years": 0,
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "description": "Designs and runs applications on Amazon Web Services."
+  },
+  {
+   "name": "Azure Cloud Engineer",
+   "family": "Cloud and DevOps",
+   "required_skills": [
+    "Azure",
+    "Linux",
+    "Docker",
+    "Git"
+   ],
+   "preferred_skills": [
+    "Kubernetes",
+    "Python",
+    "SQL",
+    "C#"
+   ],
+   "min_years": 0,
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "description": "Designs and runs applications on Microsoft Azure."
+  },
+  {
+   "name": "GCP Cloud Engineer",
+   "family": "Cloud and DevOps",
+   "required_skills": [
+    "GCP",
+    "Linux",
+    "Docker",
+    "Python"
+   ],
+   "preferred_skills": [
+    "Kubernetes",
+    "Kafka",
+    "SQL",
+    "Git"
+   ],
+   "min_years": 0,
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "description": "Designs and runs applications on Google Cloud Platform."
+  },
+  {
+   "name": "Site Reliability Engineer",
+   "family": "Cloud and DevOps",
+   "required_skills": [
+    "Linux",
+    "Kubernetes",
+    "Docker",
+    "Python",
+    "Git"
+   ],
+   "preferred_skills": [
+    "AWS",
+    "Redis",
+    "Kafka",
+    "Agile"
+   ],
+   "min_years": 0,
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "description": "Keeps production systems reliable through automation and monitoring."
+  },
+  {
+   "name": "Linux System Administrator",
+   "family": "Cloud and DevOps",
+   "required_skills": [
+    "Linux",
+    "Python",
+    "Git"
+   ],
+   "preferred_skills": [
+    "Docker",
+    "AWS",
+    "SQL",
+    "Redis"
+   ],
+   "min_years": 0,
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "description": "Maintains and secures Linux servers and automates routine tasks."
+  },
+  {
+   "name": "QA Automation Engineer",
+   "family": "Quality and Delivery",
+   "required_skills": [
+    "Selenium",
+    "Python",
+    "Git",
+    "Agile"
+   ],
+   "preferred_skills": [
+    "Java",
+    "Jira",
+    "REST API",
+    "Docker",
+    "SQL"
+   ],
+   "min_years": 0,
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "description": "Writes automated tests that check web applications before release."
+  },
+  {
+   "name": "Software Test Engineer",
+   "family": "Quality and Delivery",
+   "required_skills": [
+    "Selenium",
+    "Jira",
+    "Agile",
+    "SQL"
+   ],
+   "preferred_skills": [
+    "Java",
+    "Python",
+    "Scrum",
+    "REST API"
+   ],
+   "min_years": 0,
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "description": "Plans and runs tests, records defects and verifies fixes."
+  },
+  {
+   "name": "Scrum Master",
+   "family": "Quality and Delivery",
+   "required_skills": [
+    "Scrum",
+    "Agile",
+    "Jira"
+   ],
+   "preferred_skills": [
+    "Excel",
+    "Data Analysis",
+    "SQL"
+   ],
+   "min_years": 0,
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "description": "Coaches a team in Scrum, removes blockers and tracks delivery."
+  }
+ ]
+}

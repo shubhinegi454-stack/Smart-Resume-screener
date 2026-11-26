@@ -1,0 +1,28 @@
+Rohan Mehta
+Email: rohan.mehta@example.com | Phone: +91 98765 43210 | github.com/rohanmehta
+Gender: Male
+Date of Birth: 12/05/2002
+
+SUMMARY
+Backend developer. He builds data pipelines and REST APIs using Python and SQL.
+
+EDUCATION
+B.Tech in Computer Science, Northfield Institute of Technology
+2021 - 2025
+
+SKILLS
+Python, SQL, Flask, JS, Machine Learning, Docker, Kubernetes, scikit-learn
+
+EXPERIENCE
+Data Engineer Intern - Acme Analytics, Jun 2024 - Dec 2024
+- Built ETL jobs in Python and SQL on PostgreSQL
+- Exposed results through REST APIs using Flask
+Junior Developer - Brightside Tech, Aug 2024 - Present
+- Maintained Flask services and wrote unit tests
+
+PROJECTS
+Resume Matcher - Used NLP and spaCy to extract skills from resumes
+
+CERTIFICATIONS
+- AWS Cloud Practitioner
+- Google Data Analytics Certificate

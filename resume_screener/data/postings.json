@@ -1,0 +1,4793 @@
+{
+ "_note": "SAMPLE DATA. Companies and openings are fictional and generated for demonstration; they are not real job listings.",
+ "postings": [
+  {
+   "id": "P001",
+   "company": "Pinecrest Software",
+   "industry": "Software Services",
+   "role": "Python Backend Developer",
+   "title": "Fresher Python Backend Developer",
+   "level": "Fresher",
+   "city": "Delhi",
+   "mode": "On-site",
+   "min_years": 0,
+   "required_skills": [
+    "Python",
+    "SQL",
+    "REST API",
+    "Git"
+   ],
+   "preferred_skills": [
+    "Flask",
+    "PostgreSQL",
+    "Django",
+    "Docker"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Pinecrest Software (Software Services, Delhi, On-site) is hiring a Fresher Python Backend Developer. Required skills: Python, SQL, REST API, Git. Preferred skills: Flask, PostgreSQL, Django, Docker. Minimum experience: 0 years. Builds server-side applications and APIs in Python and works with relational databases."
+  },
+  {
+   "id": "P002",
+   "company": "Driftwood Games",
+   "industry": "Gaming",
+   "role": "Python Backend Developer",
+   "title": "Junior Python Backend Developer",
+   "level": "Junior",
+   "city": "Noida",
+   "mode": "Hybrid",
+   "min_years": 1,
+   "required_skills": [
+    "Python",
+    "SQL",
+    "REST API",
+    "Git"
+   ],
+   "preferred_skills": [
+    "Django",
+    "Docker",
+    "FastAPI"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Driftwood Games (Gaming, Noida, Hybrid) is hiring a Junior Python Backend Developer. Required skills: Python, SQL, REST API, Git. Preferred skills: Django, Docker, FastAPI. Minimum experience: 1 years. Builds server-side applications and APIs in Python and works with relational databases."
+  },
+  {
+   "id": "P003",
+   "company": "Polaris Commerce",
+   "industry": "E-commerce",
+   "role": "Python Backend Developer",
+   "title": "Python Backend Developer",
+   "level": "Mid-level",
+   "city": "Pune",
+   "mode": "On-site",
+   "min_years": 2,
+   "required_skills": [
+    "Python",
+    "SQL",
+    "REST API",
+    "Git",
+    "Agile"
+   ],
+   "preferred_skills": [
+    "Django",
+    "FastAPI",
+    "Flask"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Polaris Commerce (E-commerce, Pune, On-site) is hiring a Python Backend Developer. Required skills: Python, SQL, REST API, Git, Agile. Preferred skills: Django, FastAPI, Flask. Minimum experience: 2 years. Builds server-side applications and APIs in Python and works with relational databases."
+  },
+  {
+   "id": "P004",
+   "company": "Wavecrest Mobility",
+   "industry": "Mobility Technology",
+   "role": "Python Backend Developer",
+   "title": "Python Backend Developer",
+   "level": "Mid-level",
+   "city": "Bengaluru",
+   "mode": "Remote",
+   "min_years": 3,
+   "required_skills": [
+    "Python",
+    "SQL",
+    "REST API",
+    "Git",
+    "AWS"
+   ],
+   "preferred_skills": [
+    "PostgreSQL",
+    "Django",
+    "Docker",
+    "FastAPI"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Wavecrest Mobility (Mobility Technology, Bengaluru, Remote) is hiring a Python Backend Developer. Required skills: Python, SQL, REST API, Git, AWS. Preferred skills: PostgreSQL, Django, Docker, FastAPI. Minimum experience: 3 years. Builds server-side applications and APIs in Python and works with relational databases."
+  },
+  {
+   "id": "P005",
+   "company": "Veridian Analytics",
+   "industry": "Analytics",
+   "role": "Python Backend Developer",
+   "title": "Fresher Python Backend Developer",
+   "level": "Fresher",
+   "city": "Gurugram",
+   "mode": "On-site",
+   "min_years": 0,
+   "required_skills": [
+    "Python",
+    "SQL",
+    "REST API",
+    "Git"
+   ],
+   "preferred_skills": [
+    "Django",
+    "Docker",
+    "FastAPI",
+    "Flask"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Veridian Analytics (Analytics, Gurugram, On-site) is hiring a Fresher Python Backend Developer. Required skills: Python, SQL, REST API, Git. Preferred skills: Django, Docker, FastAPI, Flask. Minimum experience: 0 years. Builds server-side applications and APIs in Python and works with relational databases."
+  },
+  {
+   "id": "P006",
+   "company": "Cobaltway Digital",
+   "industry": "Digital Agency",
+   "role": "Java Backend Developer",
+   "title": "Fresher Java Backend Developer",
+   "level": "Fresher",
+   "city": "Remote (India)",
+   "mode": "Remote",
+   "min_years": 0,
+   "required_skills": [
+    "Java",
+    "SQL",
+    "REST API",
+    "OOP",
+    "Git"
+   ],
+   "preferred_skills": [
+    "Spring Boot",
+    "Data Structures"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Cobaltway Digital (Digital Agency, Remote (India), Remote) is hiring a Fresher Java Backend Developer. Required skills: Java, SQL, REST API, OOP, Git. Preferred skills: Spring Boot, Data Structures. Minimum experience: 0 years. Develops backend services in Java, usually with Spring Boot and a relational database."
+  },
+  {
+   "id": "P007",
+   "company": "Tidewater Travel Tech",
+   "industry": "Travel Technology",
+   "role": "Java Backend Developer",
+   "title": "Junior Java Backend Developer",
+   "level": "Junior",
+   "city": "Bengaluru",
+   "mode": "Remote",
+   "min_years": 1,
+   "required_skills": [
+    "Java",
+    "SQL",
+    "OOP",
+    "Git"
+   ],
+   "preferred_skills": [
+    "Data Structures",
+    "MySQL",
+    "Docker",
+    "Spring Boot"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Tidewater Travel Tech (Travel Technology, Bengaluru, Remote) is hiring a Junior Java Backend Developer. Required skills: Java, SQL, OOP, Git. Preferred skills: Data Structures, MySQL, Docker, Spring Boot. Minimum experience: 1 years. Develops backend services in Java, usually with Spring Boot and a relational database."
+  },
+  {
+   "id": "P008",
+   "company": "Thistle Robotics",
+   "industry": "Robotics",
+   "role": "Java Backend Developer",
+   "title": "Java Backend Developer",
+   "level": "Mid-level",
+   "city": "Bengaluru",
+   "mode": "Remote",
+   "min_years": 2,
+   "required_skills": [
+    "Java",
+    "SQL",
+    "REST API",
+    "OOP",
+    "Git",
+    "AWS"
+   ],
+   "preferred_skills": [
+    "Kubernetes",
+    "MySQL",
+    "Docker"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Thistle Robotics (Robotics, Bengaluru, Remote) is hiring a Java Backend Developer. Required skills: Java, SQL, REST API, OOP, Git, AWS. Preferred skills: Kubernetes, MySQL, Docker. Minimum experience: 2 years. Develops backend services in Java, usually with Spring Boot and a relational database."
+  },
+  {
+   "id": "P009",
+   "company": "Moonrise Studios",
+   "industry": "Gaming",
+   "role": "Java Backend Developer",
+   "title": "Java Backend Developer",
+   "level": "Mid-level",
+   "city": "Jaipur",
+   "mode": "On-site",
+   "min_years": 3,
+   "required_skills": [
+    "Java",
+    "SQL",
+    "REST API",
+    "OOP",
+    "Git",
+    "Agile"
+   ],
+   "preferred_skills": [
+    "MySQL",
+    "Spring Boot",
+    "Kubernetes"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Moonrise Studios (Gaming, Jaipur, On-site) is hiring a Java Backend Developer. Required skills: Java, SQL, REST API, OOP, Git, Agile. Preferred skills: MySQL, Spring Boot, Kubernetes. Minimum experience: 3 years. Develops backend services in Java, usually with Spring Boot and a relational database."
+  },
+  {
+   "id": "P010",
+   "company": "Gravitas Insights",
+   "industry": "Market Research",
+   "role": "Full Stack Developer",
+   "title": "Fresher Full Stack Developer",
+   "level": "Fresher",
+   "city": "Gurugram",
+   "mode": "Hybrid",
+   "min_years": 0,
+   "required_skills": [
+    "JavaScript",
+    "HTML",
+    "CSS",
+    "React",
+    "Node.js",
+    "REST API",
+    "Git"
+   ],
+   "preferred_skills": [
+    "MongoDB",
+    "AWS"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Gravitas Insights (Market Research, Gurugram, Hybrid) is hiring a Fresher Full Stack Developer. Required skills: JavaScript, HTML, CSS, React, Node.js, REST API, Git. Preferred skills: MongoDB, AWS. Minimum experience: 0 years. Builds both the user interface and the server side of web applications."
+  },
+  {
+   "id": "P011",
+   "company": "Quantico Bridge Systems",
+   "industry": "Enterprise Software",
+   "role": "Full Stack Developer",
+   "title": "Junior Full Stack Developer",
+   "level": "Junior",
+   "city": "Noida",
+   "mode": "On-site",
+   "min_years": 1,
+   "required_skills": [
+    "JavaScript",
+    "HTML",
+    "CSS",
+    "React",
+    "Node.js",
+    "REST API",
+    "Git"
+   ],
+   "preferred_skills": [
+    "TypeScript",
+    "Docker",
+    "SQL",
+    "AWS"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Quantico Bridge Systems (Enterprise Software, Noida, On-site) is hiring a Junior Full Stack Developer. Required skills: JavaScript, HTML, CSS, React, Node.js, REST API, Git. Preferred skills: TypeScript, Docker, SQL, AWS. Minimum experience: 1 years. Builds both the user interface and the server side of web applications."
+  },
+  {
+   "id": "P012",
+   "company": "Altamira EdTech",
+   "industry": "Education Technology",
+   "role": "Full Stack Developer",
+   "title": "Full Stack Developer",
+   "level": "Mid-level",
+   "city": "Hyderabad",
+   "mode": "Remote",
+   "min_years": 2,
+   "required_skills": [
+    "JavaScript",
+    "HTML",
+    "CSS",
+    "React",
+    "REST API",
+    "Git",
+    "PostgreSQL"
+   ],
+   "preferred_skills": [
+    "MongoDB",
+    "AWS",
+    "Docker",
+    "SQL"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Altamira EdTech (Education Technology, Hyderabad, Remote) is hiring a Full Stack Developer. Required skills: JavaScript, HTML, CSS, React, REST API, Git, PostgreSQL. Preferred skills: MongoDB, AWS, Docker, SQL. Minimum experience: 2 years. Builds both the user interface and the server side of web applications."
+  },
+  {
+   "id": "P013",
+   "company": "Quillstone Labs",
+   "industry": "Software Products",
+   "role": "Full Stack Developer",
+   "title": "Full Stack Developer",
+   "level": "Mid-level",
+   "city": "Chennai",
+   "mode": "Remote",
+   "min_years": 3,
+   "required_skills": [
+    "JavaScript",
+    "HTML",
+    "CSS",
+    "React",
+    "Node.js",
+    "REST API",
+    "Git",
+    "Docker"
+   ],
+   "preferred_skills": [
+    "SQL",
+    "AWS",
+    "TypeScript"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Quillstone Labs (Software Products, Chennai, Remote) is hiring a Full Stack Developer. Required skills: JavaScript, HTML, CSS, React, Node.js, REST API, Git, Docker. Preferred skills: SQL, AWS, TypeScript. Minimum experience: 3 years. Builds both the user interface and the server side of web applications."
+  },
+  {
+   "id": "P014",
+   "company": "Driftwood Games",
+   "industry": "Gaming",
+   "role": "Full Stack Developer",
+   "title": "Fresher Full Stack Developer",
+   "level": "Fresher",
+   "city": "Chennai",
+   "mode": "On-site",
+   "min_years": 0,
+   "required_skills": [
+    "JavaScript",
+    "HTML",
+    "CSS",
+    "React",
+    "Node.js",
+    "REST API",
+    "Git"
+   ],
+   "preferred_skills": [
+    "SQL",
+    "MongoDB",
+    "AWS"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Driftwood Games (Gaming, Chennai, On-site) is hiring a Fresher Full Stack Developer. Required skills: JavaScript, HTML, CSS, React, Node.js, REST API, Git. Preferred skills: SQL, MongoDB, AWS. Minimum experience: 0 years. Builds both the user interface and the server side of web applications."
+  },
+  {
+   "id": "P015",
+   "company": "Cinder & Oak Software",
+   "industry": "Software Services",
+   "role": "Frontend Developer",
+   "title": "Fresher Frontend Developer",
+   "level": "Fresher",
+   "city": "Dehradun",
+   "mode": "Hybrid",
+   "min_years": 0,
+   "required_skills": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "React",
+    "Git"
+   ],
+   "preferred_skills": [
+    "Agile",
+    "Jira"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Cinder & Oak Software (Software Services, Dehradun, Hybrid) is hiring a Fresher Frontend Developer. Required skills: HTML, CSS, JavaScript, React, Git. Preferred skills: Agile, Jira. Minimum experience: 0 years. Creates responsive user interfaces for web applications."
+  },
+  {
+   "id": "P016",
+   "company": "Fennel Foods Digital",
+   "industry": "Food Technology",
+   "role": "Frontend Developer",
+   "title": "Junior Frontend Developer",
+   "level": "Junior",
+   "city": "Dehradun",
+   "mode": "On-site",
+   "min_years": 1,
+   "required_skills": [
+    "HTML",
+    "CSS",
+    "React",
+    "Git"
+   ],
+   "preferred_skills": [
+    "Agile",
+    "Jira"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Fennel Foods Digital (Food Technology, Dehradun, On-site) is hiring a Junior Frontend Developer. Required skills: HTML, CSS, React, Git. Preferred skills: Agile, Jira. Minimum experience: 1 years. Creates responsive user interfaces for web applications."
+  },
+  {
+   "id": "P017",
+   "company": "Northgate Smart Cities",
+   "industry": "Smart City Technology",
+   "role": "Frontend Developer",
+   "title": "Frontend Developer",
+   "level": "Mid-level",
+   "city": "Mumbai",
+   "mode": "On-site",
+   "min_years": 2,
+   "required_skills": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "React",
+    "Git",
+    "Docker"
+   ],
+   "preferred_skills": [
+    "Jira",
+    "TypeScript",
+    "GitHub",
+    "Agile"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Northgate Smart Cities (Smart City Technology, Mumbai, On-site) is hiring a Frontend Developer. Required skills: HTML, CSS, JavaScript, React, Git, Docker. Preferred skills: Jira, TypeScript, GitHub, Agile. Minimum experience: 2 years. Creates responsive user interfaces for web applications."
+  },
+  {
+   "id": "P018",
+   "company": "Kestrel Fintech",
+   "industry": "Financial Technology",
+   "role": "Frontend Developer",
+   "title": "Frontend Developer",
+   "level": "Mid-level",
+   "city": "Bengaluru",
+   "mode": "Remote",
+   "min_years": 3,
+   "required_skills": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "React",
+    "Git",
+    "PostgreSQL"
+   ],
+   "preferred_skills": [
+    "REST API",
+    "Agile"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Kestrel Fintech (Financial Technology, Bengaluru, Remote) is hiring a Frontend Developer. Required skills: HTML, CSS, JavaScript, React, Git, PostgreSQL. Preferred skills: REST API, Agile. Minimum experience: 3 years. Creates responsive user interfaces for web applications."
+  },
+  {
+   "id": "P019",
+   "company": "Redwillow Logistics",
+   "industry": "Logistics",
+   "role": "Node.js Backend Developer",
+   "title": "Fresher Node.js Backend Developer",
+   "level": "Fresher",
+   "city": "Ahmedabad",
+   "mode": "On-site",
+   "min_years": 0,
+   "required_skills": [
+    "Node.js",
+    "JavaScript",
+    "REST API",
+    "MongoDB"
+   ],
+   "preferred_skills": [
+    "AWS",
+    "SQL",
+    "TypeScript",
+    "Redis"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Redwillow Logistics (Logistics, Ahmedabad, On-site) is hiring a Fresher Node.js Backend Developer. Required skills: Node.js, JavaScript, REST API, MongoDB. Preferred skills: AWS, SQL, TypeScript, Redis. Minimum experience: 0 years. Builds APIs and services with Node.js and document databases."
+  },
+  {
+   "id": "P020",
+   "company": "Cardinal Data Works",
+   "industry": "Data Services",
+   "role": "Node.js Backend Developer",
+   "title": "Junior Node.js Backend Developer",
+   "level": "Junior",
+   "city": "Hyderabad",
+   "mode": "Remote",
+   "min_years": 1,
+   "required_skills": [
+    "Node.js",
+    "JavaScript",
+    "REST API",
+    "MongoDB",
+    "Git"
+   ],
+   "preferred_skills": [
+    "AWS",
+    "Docker"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Cardinal Data Works (Data Services, Hyderabad, Remote) is hiring a Junior Node.js Backend Developer. Required skills: Node.js, JavaScript, REST API, MongoDB, Git. Preferred skills: AWS, Docker. Minimum experience: 1 years. Builds APIs and services with Node.js and document databases."
+  },
+  {
+   "id": "P021",
+   "company": "Bluepeak Cloud",
+   "industry": "Cloud Services",
+   "role": "Node.js Backend Developer",
+   "title": "Node.js Backend Developer",
+   "level": "Mid-level",
+   "city": "Hyderabad",
+   "mode": "Remote",
+   "min_years": 2,
+   "required_skills": [
+    "Node.js",
+    "JavaScript",
+    "REST API",
+    "MongoDB",
+    "Git",
+    "AWS"
+   ],
+   "preferred_skills": [
+    "TypeScript",
+    "SQL"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Bluepeak Cloud (Cloud Services, Hyderabad, Remote) is hiring a Node.js Backend Developer. Required skills: Node.js, JavaScript, REST API, MongoDB, Git, AWS. Preferred skills: TypeScript, SQL. Minimum experience: 2 years. Builds APIs and services with Node.js and document databases."
+  },
+  {
+   "id": "P022",
+   "company": "Paperkite Media",
+   "industry": "Media",
+   "role": "Node.js Backend Developer",
+   "title": "Node.js Backend Developer",
+   "level": "Mid-level",
+   "city": "Kolkata",
+   "mode": "On-site",
+   "min_years": 3,
+   "required_skills": [
+    "JavaScript",
+    "REST API",
+    "MongoDB",
+    "Git",
+    "Agile"
+   ],
+   "preferred_skills": [
+    "Redis",
+    "TypeScript"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Paperkite Media (Media, Kolkata, On-site) is hiring a Node.js Backend Developer. Required skills: JavaScript, REST API, MongoDB, Git, Agile. Preferred skills: Redis, TypeScript. Minimum experience: 3 years. Builds APIs and services with Node.js and document databases."
+  },
+  {
+   "id": "P023",
+   "company": "Altamira EdTech",
+   "industry": "Education Technology",
+   "role": "PHP Web Developer",
+   "title": "Fresher PHP Web Developer",
+   "level": "Fresher",
+   "city": "Mumbai",
+   "mode": "Remote",
+   "min_years": 0,
+   "required_skills": [
+    "PHP",
+    "MySQL",
+    "HTML",
+    "CSS",
+    "JavaScript"
+   ],
+   "preferred_skills": [
+    "SQL",
+    "Linux",
+    "REST API"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Altamira EdTech (Education Technology, Mumbai, Remote) is hiring a Fresher PHP Web Developer. Required skills: PHP, MySQL, HTML, CSS, JavaScript. Preferred skills: SQL, Linux, REST API. Minimum experience: 0 years. Develops and maintains dynamic websites with PHP and MySQL."
+  },
+  {
+   "id": "P024",
+   "company": "Lumora Data",
+   "industry": "Data Services",
+   "role": "PHP Web Developer",
+   "title": "Junior PHP Web Developer",
+   "level": "Junior",
+   "city": "Ahmedabad",
+   "mode": "Remote",
+   "min_years": 1,
+   "required_skills": [
+    "MySQL",
+    "HTML",
+    "CSS",
+    "JavaScript"
+   ],
+   "preferred_skills": [
+    "Linux",
+    "REST API",
+    "Git",
+    "SQL"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Lumora Data (Data Services, Ahmedabad, Remote) is hiring a Junior PHP Web Developer. Required skills: MySQL, HTML, CSS, JavaScript. Preferred skills: Linux, REST API, Git, SQL. Minimum experience: 1 years. Develops and maintains dynamic websites with PHP and MySQL."
+  },
+  {
+   "id": "P025",
+   "company": "Solace Retail Systems",
+   "industry": "Retail Technology",
+   "role": "PHP Web Developer",
+   "title": "PHP Web Developer",
+   "level": "Mid-level",
+   "city": "Gurugram",
+   "mode": "On-site",
+   "min_years": 2,
+   "required_skills": [
+    "PHP",
+    "MySQL",
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Docker"
+   ],
+   "preferred_skills": [
+    "Git",
+    "REST API",
+    "Linux"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Solace Retail Systems (Retail Technology, Gurugram, On-site) is hiring a PHP Web Developer. Required skills: PHP, MySQL, HTML, CSS, JavaScript, Docker. Preferred skills: Git, REST API, Linux. Minimum experience: 2 years. Develops and maintains dynamic websites with PHP and MySQL."
+  },
+  {
+   "id": "P026",
+   "company": "Harborlight Insurance Tech",
+   "industry": "Insurance Technology",
+   "role": "PHP Web Developer",
+   "title": "PHP Web Developer",
+   "level": "Mid-level",
+   "city": "Kolkata",
+   "mode": "Remote",
+   "min_years": 3,
+   "required_skills": [
+    "MySQL",
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "PostgreSQL"
+   ],
+   "preferred_skills": [
+    "REST API",
+    "Linux",
+    "SQL"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Harborlight Insurance Tech (Insurance Technology, Kolkata, Remote) is hiring a PHP Web Developer. Required skills: MySQL, HTML, CSS, JavaScript, PostgreSQL. Preferred skills: REST API, Linux, SQL. Minimum experience: 3 years. Develops and maintains dynamic websites with PHP and MySQL."
+  },
+  {
+   "id": "P027",
+   "company": "Lantern Security Services",
+   "industry": "IT Services",
+   "role": "C++ Software Engineer",
+   "title": "Fresher C++ Software Engineer",
+   "level": "Fresher",
+   "city": "Ahmedabad",
+   "mode": "On-site",
+   "min_years": 0,
+   "required_skills": [
+    "C++",
+    "Data Structures",
+    "Algorithms",
+    "Git"
+   ],
+   "preferred_skills": [
+    "Linux",
+    "Python"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Lantern Security Services (IT Services, Ahmedabad, On-site) is hiring a Fresher C++ Software Engineer. Required skills: C++, Data Structures, Algorithms, Git. Preferred skills: Linux, Python. Minimum experience: 0 years. Writes performance-sensitive software in C++."
+  },
+  {
+   "id": "P028",
+   "company": "Nimbus Harbor",
+   "industry": "Cloud Services",
+   "role": "C++ Software Engineer",
+   "title": "Junior C++ Software Engineer",
+   "level": "Junior",
+   "city": "Chennai",
+   "mode": "On-site",
+   "min_years": 1,
+   "required_skills": [
+    "C++",
+    "Data Structures",
+    "Algorithms",
+    "OOP",
+    "Git"
+   ],
+   "preferred_skills": [
+    "SQL",
+    "Linux",
+    "Python"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Nimbus Harbor (Cloud Services, Chennai, On-site) is hiring a Junior C++ Software Engineer. Required skills: C++, Data Structures, Algorithms, OOP, Git. Preferred skills: SQL, Linux, Python. Minimum experience: 1 years. Writes performance-sensitive software in C++."
+  },
+  {
+   "id": "P029",
+   "company": "Vantara Telecom Solutions",
+   "industry": "Telecom",
+   "role": "C++ Software Engineer",
+   "title": "C++ Software Engineer",
+   "level": "Mid-level",
+   "city": "Remote (India)",
+   "mode": "Remote",
+   "min_years": 2,
+   "required_skills": [
+    "Data Structures",
+    "Algorithms",
+    "OOP",
+    "Git",
+    "PostgreSQL"
+   ],
+   "preferred_skills": [
+    "SQL",
+    "Linux",
+    "Python"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Vantara Telecom Solutions (Telecom, Remote (India), Remote) is hiring a C++ Software Engineer. Required skills: Data Structures, Algorithms, OOP, Git, PostgreSQL. Preferred skills: SQL, Linux, Python. Minimum experience: 2 years. Writes performance-sensitive software in C++."
+  },
+  {
+   "id": "P030",
+   "company": "Thistle Robotics",
+   "industry": "Robotics",
+   "role": "C++ Software Engineer",
+   "title": "C++ Software Engineer",
+   "level": "Mid-level",
+   "city": "Remote (India)",
+   "mode": "Remote",
+   "min_years": 3,
+   "required_skills": [
+    "C++",
+    "Data Structures",
+    "Algorithms",
+    "OOP",
+    "Git",
+    "Docker"
+   ],
+   "preferred_skills": [
+    "Linux",
+    "Python"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Thistle Robotics (Robotics, Remote (India), Remote) is hiring a C++ Software Engineer. Required skills: C++, Data Structures, Algorithms, OOP, Git, Docker. Preferred skills: Linux, Python. Minimum experience: 3 years. Writes performance-sensitive software in C++."
+  },
+  {
+   "id": "P031",
+   "company": "Quillstone Labs",
+   "industry": "Software Products",
+   "role": "C# Developer",
+   "title": "Fresher C# Developer",
+   "level": "Fresher",
+   "city": "Dehradun",
+   "mode": "On-site",
+   "min_years": 0,
+   "required_skills": [
+    "C#",
+    "OOP",
+    "SQL",
+    "Git"
+   ],
+   "preferred_skills": [
+    "REST API",
+    "Agile",
+    "Azure",
+    "JavaScript"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Quillstone Labs (Software Products, Dehradun, On-site) is hiring a Fresher C# Developer. Required skills: C#, OOP, SQL, Git. Preferred skills: REST API, Agile, Azure, JavaScript. Minimum experience: 0 years. Builds business applications and services in C#."
+  },
+  {
+   "id": "P032",
+   "company": "Paperkite Media",
+   "industry": "Media",
+   "role": "C# Developer",
+   "title": "Junior C# Developer",
+   "level": "Junior",
+   "city": "Jaipur",
+   "mode": "Hybrid",
+   "min_years": 1,
+   "required_skills": [
+    "C#",
+    "OOP",
+    "SQL",
+    "Git"
+   ],
+   "preferred_skills": [
+    "Azure",
+    "REST API"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Paperkite Media (Media, Jaipur, Hybrid) is hiring a Junior C# Developer. Required skills: C#, OOP, SQL, Git. Preferred skills: Azure, REST API. Minimum experience: 1 years. Builds business applications and services in C#."
+  },
+  {
+   "id": "P033",
+   "company": "Stellarfold AI",
+   "industry": "Artificial Intelligence",
+   "role": "C# Developer",
+   "title": "C# Developer",
+   "level": "Mid-level",
+   "city": "Kolkata",
+   "mode": "On-site",
+   "min_years": 2,
+   "required_skills": [
+    "C#",
+    "OOP",
+    "SQL",
+    "Git",
+    "AWS"
+   ],
+   "preferred_skills": [
+    "Azure",
+    "Agile",
+    "REST API",
+    "JavaScript"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Stellarfold AI (Artificial Intelligence, Kolkata, On-site) is hiring a C# Developer. Required skills: C#, OOP, SQL, Git, AWS. Preferred skills: Azure, Agile, REST API, JavaScript. Minimum experience: 2 years. Builds business applications and services in C#."
+  },
+  {
+   "id": "P034",
+   "company": "Zephyr Quant Labs",
+   "industry": "Quantitative Research",
+   "role": "C# Developer",
+   "title": "C# Developer",
+   "level": "Mid-level",
+   "city": "Noida",
+   "mode": "Remote",
+   "min_years": 3,
+   "required_skills": [
+    "C#",
+    "OOP",
+    "SQL",
+    "Git",
+    "PostgreSQL"
+   ],
+   "preferred_skills": [
+    "Azure",
+    "REST API",
+    "JavaScript",
+    "Agile"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Zephyr Quant Labs (Quantitative Research, Noida, Remote) is hiring a C# Developer. Required skills: C#, OOP, SQL, Git, PostgreSQL. Preferred skills: Azure, REST API, JavaScript, Agile. Minimum experience: 3 years. Builds business applications and services in C#."
+  },
+  {
+   "id": "P035",
+   "company": "Driftwood Games",
+   "industry": "Gaming",
+   "role": "Python API Developer",
+   "title": "Fresher Python API Developer",
+   "level": "Fresher",
+   "city": "Remote (India)",
+   "mode": "Remote",
+   "min_years": 0,
+   "required_skills": [
+    "Python",
+    "FastAPI",
+    "REST API",
+    "SQL"
+   ],
+   "preferred_skills": [
+    "PostgreSQL",
+    "Flask",
+    "AWS"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Driftwood Games (Gaming, Remote (India), Remote) is hiring a Fresher Python API Developer. Required skills: Python, FastAPI, REST API, SQL. Preferred skills: PostgreSQL, Flask, AWS. Minimum experience: 0 years. Designs and maintains REST APIs in Python."
+  },
+  {
+   "id": "P036",
+   "company": "Cinder & Oak Software",
+   "industry": "Software Services",
+   "role": "Python API Developer",
+   "title": "Junior Python API Developer",
+   "level": "Junior",
+   "city": "Jaipur",
+   "mode": "Hybrid",
+   "min_years": 1,
+   "required_skills": [
+    "Python",
+    "FastAPI",
+    "REST API",
+    "SQL"
+   ],
+   "preferred_skills": [
+    "Docker",
+    "Flask"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Cinder & Oak Software (Software Services, Jaipur, Hybrid) is hiring a Junior Python API Developer. Required skills: Python, FastAPI, REST API, SQL. Preferred skills: Docker, Flask. Minimum experience: 1 years. Designs and maintains REST APIs in Python."
+  },
+  {
+   "id": "P037",
+   "company": "Wavecrest Mobility",
+   "industry": "Mobility Technology",
+   "role": "Python API Developer",
+   "title": "Python API Developer",
+   "level": "Mid-level",
+   "city": "Noida",
+   "mode": "Hybrid",
+   "min_years": 2,
+   "required_skills": [
+    "Python",
+    "FastAPI",
+    "REST API",
+    "SQL",
+    "PostgreSQL"
+   ],
+   "preferred_skills": [
+    "AWS"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Wavecrest Mobility (Mobility Technology, Noida, Hybrid) is hiring a Python API Developer. Required skills: Python, FastAPI, REST API, SQL, PostgreSQL. Preferred skills: AWS. Minimum experience: 2 years. Designs and maintains REST APIs in Python."
+  },
+  {
+   "id": "P038",
+   "company": "Northgate Smart Cities",
+   "industry": "Smart City Technology",
+   "role": "Python API Developer",
+   "title": "Python API Developer",
+   "level": "Mid-level",
+   "city": "Chennai",
+   "mode": "Hybrid",
+   "min_years": 3,
+   "required_skills": [
+    "Python",
+    "FastAPI",
+    "REST API",
+    "SQL",
+    "AWS"
+   ],
+   "preferred_skills": [
+    "Flask",
+    "Docker",
+    "PostgreSQL"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Northgate Smart Cities (Smart City Technology, Chennai, Hybrid) is hiring a Python API Developer. Required skills: Python, FastAPI, REST API, SQL, AWS. Preferred skills: Flask, Docker, PostgreSQL. Minimum experience: 3 years. Designs and maintains REST APIs in Python."
+  },
+  {
+   "id": "P039",
+   "company": "Tidewater Travel Tech",
+   "industry": "Travel Technology",
+   "role": "Software Engineer (Generalist)",
+   "title": "Fresher Software Engineer (Generalist)",
+   "level": "Fresher",
+   "city": "Kolkata",
+   "mode": "Remote",
+   "min_years": 0,
+   "required_skills": [
+    "Data Structures",
+    "Algorithms",
+    "OOP",
+    "Git"
+   ],
+   "preferred_skills": [
+    "GitHub",
+    "Python"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Tidewater Travel Tech (Travel Technology, Kolkata, Remote) is hiring a Fresher Software Engineer (Generalist). Required skills: Data Structures, Algorithms, OOP, Git. Preferred skills: GitHub, Python. Minimum experience: 0 years. Entry-level engineer who applies core computer science fundamentals across projects."
+  },
+  {
+   "id": "P040",
+   "company": "Opaline Payments",
+   "industry": "Payments",
+   "role": "Software Engineer (Generalist)",
+   "title": "Junior Software Engineer (Generalist)",
+   "level": "Junior",
+   "city": "Noida",
+   "mode": "Hybrid",
+   "min_years": 1,
+   "required_skills": [
+    "Data Structures",
+    "Algorithms",
+    "OOP",
+    "Git"
+   ],
+   "preferred_skills": [
+    "Agile",
+    "Java"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Opaline Payments (Payments, Noida, Hybrid) is hiring a Junior Software Engineer (Generalist). Required skills: Data Structures, Algorithms, OOP, Git. Preferred skills: Agile, Java. Minimum experience: 1 years. Entry-level engineer who applies core computer science fundamentals across projects."
+  },
+  {
+   "id": "P041",
+   "company": "Moonrise Studios",
+   "industry": "Gaming",
+   "role": "Software Engineer (Generalist)",
+   "title": "Software Engineer (Generalist)",
+   "level": "Mid-level",
+   "city": "Ahmedabad",
+   "mode": "Hybrid",
+   "min_years": 2,
+   "required_skills": [
+    "Data Structures",
+    "Algorithms",
+    "OOP",
+    "Git",
+    "Docker"
+   ],
+   "preferred_skills": [
+    "Java",
+    "Agile"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Moonrise Studios (Gaming, Ahmedabad, Hybrid) is hiring a Software Engineer (Generalist). Required skills: Data Structures, Algorithms, OOP, Git, Docker. Preferred skills: Java, Agile. Minimum experience: 2 years. Entry-level engineer who applies core computer science fundamentals across projects."
+  },
+  {
+   "id": "P042",
+   "company": "Hexaloom Systems",
+   "industry": "Enterprise Software",
+   "role": "Software Engineer (Generalist)",
+   "title": "Software Engineer (Generalist)",
+   "level": "Mid-level",
+   "city": "Jaipur",
+   "mode": "Hybrid",
+   "min_years": 3,
+   "required_skills": [
+    "Data Structures",
+    "Algorithms",
+    "OOP",
+    "Git",
+    "AWS"
+   ],
+   "preferred_skills": [
+    "Python",
+    "SQL",
+    "Java",
+    "Agile"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Hexaloom Systems (Enterprise Software, Jaipur, Hybrid) is hiring a Software Engineer (Generalist). Required skills: Data Structures, Algorithms, OOP, Git, AWS. Preferred skills: Python, SQL, Java, Agile. Minimum experience: 3 years. Entry-level engineer who applies core computer science fundamentals across projects."
+  },
+  {
+   "id": "P043",
+   "company": "Marrow Bio Informatics",
+   "industry": "Bio Informatics",
+   "role": "Data Analyst",
+   "title": "Fresher Data Analyst",
+   "level": "Fresher",
+   "city": "Chennai",
+   "mode": "Hybrid",
+   "min_years": 0,
+   "required_skills": [
+    "SQL",
+    "Excel",
+    "Python",
+    "Data Analysis",
+    "Data Visualization"
+   ],
+   "preferred_skills": [
+    "Statistics",
+    "Pandas"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Marrow Bio Informatics (Bio Informatics, Chennai, Hybrid) is hiring a Fresher Data Analyst. Required skills: SQL, Excel, Python, Data Analysis, Data Visualization. Preferred skills: Statistics, Pandas. Minimum experience: 0 years. Turns raw data into findings and dashboards that support business decisions."
+  },
+  {
+   "id": "P044",
+   "company": "Zephyr Quant Labs",
+   "industry": "Quantitative Research",
+   "role": "Data Analyst",
+   "title": "Junior Data Analyst",
+   "level": "Junior",
+   "city": "Gurugram",
+   "mode": "Remote",
+   "min_years": 1,
+   "required_skills": [
+    "SQL",
+    "Excel",
+    "Python",
+    "Data Visualization"
+   ],
+   "preferred_skills": [
+    "NumPy",
+    "Pandas",
+    "Matplotlib",
+    "Statistics"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Zephyr Quant Labs (Quantitative Research, Gurugram, Remote) is hiring a Junior Data Analyst. Required skills: SQL, Excel, Python, Data Visualization. Preferred skills: NumPy, Pandas, Matplotlib, Statistics. Minimum experience: 1 years. Turns raw data into findings and dashboards that support business decisions."
+  },
+  {
+   "id": "P045",
+   "company": "Quillstone Labs",
+   "industry": "Software Products",
+   "role": "Data Analyst",
+   "title": "Data Analyst",
+   "level": "Mid-level",
+   "city": "Kolkata",
+   "mode": "On-site",
+   "min_years": 2,
+   "required_skills": [
+    "SQL",
+    "Excel",
+    "Python",
+    "Data Visualization",
+    "ETL"
+   ],
+   "preferred_skills": [
+    "Matplotlib",
+    "Pandas",
+    "Power BI",
+    "NumPy"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Quillstone Labs (Software Products, Kolkata, On-site) is hiring a Data Analyst. Required skills: SQL, Excel, Python, Data Visualization, ETL. Preferred skills: Matplotlib, Pandas, Power BI, NumPy. Minimum experience: 2 years. Turns raw data into findings and dashboards that support business decisions."
+  },
+  {
+   "id": "P046",
+   "company": "Driftwood Games",
+   "industry": "Gaming",
+   "role": "Data Analyst",
+   "title": "Data Analyst",
+   "level": "Mid-level",
+   "city": "Hyderabad",
+   "mode": "Remote",
+   "min_years": 3,
+   "required_skills": [
+    "SQL",
+    "Excel",
+    "Python",
+    "Data Analysis",
+    "Data Visualization",
+    "Tableau"
+   ],
+   "preferred_skills": [
+    "Pandas",
+    "NumPy"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Driftwood Games (Gaming, Hyderabad, Remote) is hiring a Data Analyst. Required skills: SQL, Excel, Python, Data Analysis, Data Visualization, Tableau. Preferred skills: Pandas, NumPy. Minimum experience: 3 years. Turns raw data into findings and dashboards that support business decisions."
+  },
+  {
+   "id": "P047",
+   "company": "Polaris Commerce",
+   "industry": "E-commerce",
+   "role": "Data Analyst",
+   "title": "Fresher Data Analyst",
+   "level": "Fresher",
+   "city": "Jaipur",
+   "mode": "Remote",
+   "min_years": 0,
+   "required_skills": [
+    "SQL",
+    "Excel",
+    "Python",
+    "Data Analysis",
+    "Data Visualization"
+   ],
+   "preferred_skills": [
+    "Pandas",
+    "Statistics",
+    "Matplotlib",
+    "Power BI"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Polaris Commerce (E-commerce, Jaipur, Remote) is hiring a Fresher Data Analyst. Required skills: SQL, Excel, Python, Data Analysis, Data Visualization. Preferred skills: Pandas, Statistics, Matplotlib, Power BI. Minimum experience: 0 years. Turns raw data into findings and dashboards that support business decisions."
+  },
+  {
+   "id": "P048",
+   "company": "Fennel Foods Digital",
+   "industry": "Food Technology",
+   "role": "Junior Data Analyst",
+   "title": "Fresher Junior Data Analyst",
+   "level": "Fresher",
+   "city": "Ahmedabad",
+   "mode": "Hybrid",
+   "min_years": 0,
+   "required_skills": [
+    "Excel",
+    "SQL",
+    "Data Analysis"
+   ],
+   "preferred_skills": [
+    "Power BI",
+    "Python",
+    "Statistics"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Fennel Foods Digital (Food Technology, Ahmedabad, Hybrid) is hiring a Fresher Junior Data Analyst. Required skills: Excel, SQL, Data Analysis. Preferred skills: Power BI, Python, Statistics. Minimum experience: 0 years. Entry-level analyst who cleans data, builds reports and answers questions with SQL and Excel."
+  },
+  {
+   "id": "P049",
+   "company": "Northgate Smart Cities",
+   "industry": "Smart City Technology",
+   "role": "Junior Data Analyst",
+   "title": "Junior Junior Data Analyst",
+   "level": "Junior",
+   "city": "Hyderabad",
+   "mode": "Hybrid",
+   "min_years": 1,
+   "required_skills": [
+    "Excel",
+    "SQL",
+    "Data Analysis"
+   ],
+   "preferred_skills": [
+    "Statistics",
+    "Data Cleaning",
+    "Python",
+    "Power BI"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Northgate Smart Cities (Smart City Technology, Hyderabad, Hybrid) is hiring a Junior Junior Data Analyst. Required skills: Excel, SQL, Data Analysis. Preferred skills: Statistics, Data Cleaning, Python, Power BI. Minimum experience: 1 years. Entry-level analyst who cleans data, builds reports and answers questions with SQL and Excel."
+  },
+  {
+   "id": "P050",
+   "company": "Kestrel Fintech",
+   "industry": "Financial Technology",
+   "role": "Junior Data Analyst",
+   "title": "Junior Data Analyst",
+   "level": "Mid-level",
+   "city": "Noida",
+   "mode": "On-site",
+   "min_years": 2,
+   "required_skills": [
+    "Excel",
+    "SQL",
+    "Data Analysis",
+    "Tableau"
+   ],
+   "preferred_skills": [
+    "Statistics",
+    "Data Cleaning",
+    "Power BI"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Kestrel Fintech (Financial Technology, Noida, On-site) is hiring a Junior Data Analyst. Required skills: Excel, SQL, Data Analysis, Tableau. Preferred skills: Statistics, Data Cleaning, Power BI. Minimum experience: 2 years. Entry-level analyst who cleans data, builds reports and answers questions with SQL and Excel."
+  },
+  {
+   "id": "P051",
+   "company": "Emberlight Energy Systems",
+   "industry": "Energy Technology",
+   "role": "Junior Data Analyst",
+   "title": "Junior Data Analyst",
+   "level": "Mid-level",
+   "city": "Dehradun",
+   "mode": "On-site",
+   "min_years": 3,
+   "required_skills": [
+    "Excel",
+    "SQL",
+    "Data Analysis",
+    "Statistics"
+   ],
+   "preferred_skills": [
+    "Data Cleaning",
+    "Python",
+    "Power BI"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Emberlight Energy Systems (Energy Technology, Dehradun, On-site) is hiring a Junior Data Analyst. Required skills: Excel, SQL, Data Analysis, Statistics. Preferred skills: Data Cleaning, Python, Power BI. Minimum experience: 3 years. Entry-level analyst who cleans data, builds reports and answers questions with SQL and Excel."
+  },
+  {
+   "id": "P052",
+   "company": "Moonrise Studios",
+   "industry": "Gaming",
+   "role": "Business Intelligence Analyst",
+   "title": "Fresher Business Intelligence Analyst",
+   "level": "Fresher",
+   "city": "Noida",
+   "mode": "Remote",
+   "min_years": 0,
+   "required_skills": [
+    "SQL",
+    "Power BI",
+    "Data Visualization",
+    "Excel"
+   ],
+   "preferred_skills": [
+    "Data Analysis",
+    "Statistics"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Moonrise Studios (Gaming, Noida, Remote) is hiring a Fresher Business Intelligence Analyst. Required skills: SQL, Power BI, Data Visualization, Excel. Preferred skills: Data Analysis, Statistics. Minimum experience: 0 years. Builds dashboards and reports that track business performance."
+  },
+  {
+   "id": "P053",
+   "company": "Bluepeak Cloud",
+   "industry": "Cloud Services",
+   "role": "Business Intelligence Analyst",
+   "title": "Junior Business Intelligence Analyst",
+   "level": "Junior",
+   "city": "Jaipur",
+   "mode": "On-site",
+   "min_years": 1,
+   "required_skills": [
+    "SQL",
+    "Power BI",
+    "Data Visualization",
+    "Excel"
+   ],
+   "preferred_skills": [
+    "ETL",
+    "Statistics",
+    "Python"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Bluepeak Cloud (Cloud Services, Jaipur, On-site) is hiring a Junior Business Intelligence Analyst. Required skills: SQL, Power BI, Data Visualization, Excel. Preferred skills: ETL, Statistics, Python. Minimum experience: 1 years. Builds dashboards and reports that track business performance."
+  },
+  {
+   "id": "P054",
+   "company": "Tidewater Travel Tech",
+   "industry": "Travel Technology",
+   "role": "Business Intelligence Analyst",
+   "title": "Business Intelligence Analyst",
+   "level": "Mid-level",
+   "city": "Chennai",
+   "mode": "Hybrid",
+   "min_years": 2,
+   "required_skills": [
+    "SQL",
+    "Power BI",
+    "Data Visualization",
+    "Excel",
+    "Python"
+   ],
+   "preferred_skills": [
+    "Statistics"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Tidewater Travel Tech (Travel Technology, Chennai, Hybrid) is hiring a Business Intelligence Analyst. Required skills: SQL, Power BI, Data Visualization, Excel, Python. Preferred skills: Statistics. Minimum experience: 2 years. Builds dashboards and reports that track business performance."
+  },
+  {
+   "id": "P055",
+   "company": "Marrow Bio Informatics",
+   "industry": "Bio Informatics",
+   "role": "Business Intelligence Analyst",
+   "title": "Business Intelligence Analyst",
+   "level": "Mid-level",
+   "city": "Kolkata",
+   "mode": "Hybrid",
+   "min_years": 3,
+   "required_skills": [
+    "SQL",
+    "Power BI",
+    "Data Visualization",
+    "Excel",
+    "ETL"
+   ],
+   "preferred_skills": [
+    "Python",
+    "Data Analysis",
+    "Statistics"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Marrow Bio Informatics (Bio Informatics, Kolkata, Hybrid) is hiring a Business Intelligence Analyst. Required skills: SQL, Power BI, Data Visualization, Excel, ETL. Preferred skills: Python, Data Analysis, Statistics. Minimum experience: 3 years. Builds dashboards and reports that track business performance."
+  },
+  {
+   "id": "P056",
+   "company": "Orbitline Technologies",
+   "industry": "Logistics Technology",
+   "role": "Power BI Developer",
+   "title": "Fresher Power BI Developer",
+   "level": "Fresher",
+   "city": "Chennai",
+   "mode": "On-site",
+   "min_years": 0,
+   "required_skills": [
+    "Power BI",
+    "SQL",
+    "Data Visualization",
+    "ETL"
+   ],
+   "preferred_skills": [
+    "Database Design",
+    "Python",
+    "Excel"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Orbitline Technologies (Logistics Technology, Chennai, On-site) is hiring a Fresher Power BI Developer. Required skills: Power BI, SQL, Data Visualization, ETL. Preferred skills: Database Design, Python, Excel. Minimum experience: 0 years. Designs data models and Power BI reports for business teams."
+  },
+  {
+   "id": "P057",
+   "company": "Driftwood Games",
+   "industry": "Gaming",
+   "role": "Power BI Developer",
+   "title": "Junior Power BI Developer",
+   "level": "Junior",
+   "city": "Ahmedabad",
+   "mode": "Hybrid",
+   "min_years": 1,
+   "required_skills": [
+    "Power BI",
+    "SQL",
+    "Data Visualization",
+    "ETL"
+   ],
+   "preferred_skills": [
+    "Python",
+    "Excel"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Driftwood Games (Gaming, Ahmedabad, Hybrid) is hiring a Junior Power BI Developer. Required skills: Power BI, SQL, Data Visualization, ETL. Preferred skills: Python, Excel. Minimum experience: 1 years. Designs data models and Power BI reports for business teams."
+  },
+  {
+   "id": "P058",
+   "company": "Harborlight Insurance Tech",
+   "industry": "Insurance Technology",
+   "role": "Power BI Developer",
+   "title": "Power BI Developer",
+   "level": "Mid-level",
+   "city": "Gurugram",
+   "mode": "Hybrid",
+   "min_years": 2,
+   "required_skills": [
+    "Power BI",
+    "SQL",
+    "Data Visualization",
+    "ETL",
+    "Python"
+   ],
+   "preferred_skills": [
+    "Azure",
+    "Database Design",
+    "Excel"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Harborlight Insurance Tech (Insurance Technology, Gurugram, Hybrid) is hiring a Power BI Developer. Required skills: Power BI, SQL, Data Visualization, ETL, Python. Preferred skills: Azure, Database Design, Excel. Minimum experience: 2 years. Designs data models and Power BI reports for business teams."
+  },
+  {
+   "id": "P059",
+   "company": "Altamira EdTech",
+   "industry": "Education Technology",
+   "role": "Power BI Developer",
+   "title": "Power BI Developer",
+   "level": "Mid-level",
+   "city": "Ahmedabad",
+   "mode": "Remote",
+   "min_years": 3,
+   "required_skills": [
+    "Power BI",
+    "SQL",
+    "Data Visualization",
+    "ETL",
+    "Tableau"
+   ],
+   "preferred_skills": [
+    "Database Design",
+    "Azure",
+    "Python",
+    "Excel"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Altamira EdTech (Education Technology, Ahmedabad, Remote) is hiring a Power BI Developer. Required skills: Power BI, SQL, Data Visualization, ETL, Tableau. Preferred skills: Database Design, Azure, Python, Excel. Minimum experience: 3 years. Designs data models and Power BI reports for business teams."
+  },
+  {
+   "id": "P060",
+   "company": "Auralis Health Tech",
+   "industry": "Health Technology",
+   "role": "Data Visualization Specialist",
+   "title": "Fresher Data Visualization Specialist",
+   "level": "Fresher",
+   "city": "Bengaluru",
+   "mode": "Hybrid",
+   "min_years": 0,
+   "required_skills": [
+    "Tableau",
+    "Power BI",
+    "Data Visualization",
+    "Data Analysis"
+   ],
+   "preferred_skills": [
+    "Excel",
+    "Python"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Auralis Health Tech (Health Technology, Bengaluru, Hybrid) is hiring a Fresher Data Visualization Specialist. Required skills: Tableau, Power BI, Data Visualization, Data Analysis. Preferred skills: Excel, Python. Minimum experience: 0 years. Creates clear charts and interactive dashboards from analysed data."
+  },
+  {
+   "id": "P061",
+   "company": "Vantara Telecom Solutions",
+   "industry": "Telecom",
+   "role": "Data Visualization Specialist",
+   "title": "Junior Data Visualization Specialist",
+   "level": "Junior",
+   "city": "Gurugram",
+   "mode": "Remote",
+   "min_years": 1,
+   "required_skills": [
+    "Tableau",
+    "Power BI",
+    "Data Visualization",
+    "Data Analysis"
+   ],
+   "preferred_skills": [
+    "Statistics",
+    "Excel",
+    "Matplotlib",
+    "Python"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Vantara Telecom Solutions (Telecom, Gurugram, Remote) is hiring a Junior Data Visualization Specialist. Required skills: Tableau, Power BI, Data Visualization, Data Analysis. Preferred skills: Statistics, Excel, Matplotlib, Python. Minimum experience: 1 years. Creates clear charts and interactive dashboards from analysed data."
+  },
+  {
+   "id": "P062",
+   "company": "Thistle Robotics",
+   "industry": "Robotics",
+   "role": "Data Visualization Specialist",
+   "title": "Data Visualization Specialist",
+   "level": "Mid-level",
+   "city": "Kolkata",
+   "mode": "On-site",
+   "min_years": 2,
+   "required_skills": [
+    "Tableau",
+    "Power BI",
+    "Data Visualization",
+    "Data Analysis",
+    "ETL"
+   ],
+   "preferred_skills": [
+    "Matplotlib",
+    "SQL",
+    "Statistics",
+    "Python"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Thistle Robotics (Robotics, Kolkata, On-site) is hiring a Data Visualization Specialist. Required skills: Tableau, Power BI, Data Visualization, Data Analysis, ETL. Preferred skills: Matplotlib, SQL, Statistics, Python. Minimum experience: 2 years. Creates clear charts and interactive dashboards from analysed data."
+  },
+  {
+   "id": "P063",
+   "company": "Cardinal Data Works",
+   "industry": "Data Services",
+   "role": "Data Visualization Specialist",
+   "title": "Data Visualization Specialist",
+   "level": "Mid-level",
+   "city": "Remote (India)",
+   "mode": "Remote",
+   "min_years": 3,
+   "required_skills": [
+    "Tableau",
+    "Power BI",
+    "Data Visualization",
+    "Data Analysis",
+    "ETL"
+   ],
+   "preferred_skills": [
+    "Excel",
+    "Python",
+    "Matplotlib",
+    "Statistics"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Cardinal Data Works (Data Services, Remote (India), Remote) is hiring a Data Visualization Specialist. Required skills: Tableau, Power BI, Data Visualization, Data Analysis, ETL. Preferred skills: Excel, Python, Matplotlib, Statistics. Minimum experience: 3 years. Creates clear charts and interactive dashboards from analysed data."
+  },
+  {
+   "id": "P064",
+   "company": "Ironvale Manufacturing Tech",
+   "industry": "Manufacturing Technology",
+   "role": "Statistical Analyst",
+   "title": "Fresher Statistical Analyst",
+   "level": "Fresher",
+   "city": "Chennai",
+   "mode": "Remote",
+   "min_years": 0,
+   "required_skills": [
+    "Statistics",
+    "Data Analysis",
+    "Excel",
+    "Python"
+   ],
+   "preferred_skills": [
+    "Data Visualization",
+    "SQL",
+    "NumPy"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "statistics"
+   ],
+   "jd_text": "Ironvale Manufacturing Tech (Manufacturing Technology, Chennai, Remote) is hiring a Fresher Statistical Analyst. Required skills: Statistics, Data Analysis, Excel, Python. Preferred skills: Data Visualization, SQL, NumPy. Minimum experience: 0 years. Applies statistical methods to measure, test and explain patterns in data."
+  },
+  {
+   "id": "P065",
+   "company": "Stellarfold AI",
+   "industry": "Artificial Intelligence",
+   "role": "Statistical Analyst",
+   "title": "Junior Statistical Analyst",
+   "level": "Junior",
+   "city": "Kolkata",
+   "mode": "On-site",
+   "min_years": 1,
+   "required_skills": [
+    "Statistics",
+    "Data Analysis",
+    "Excel",
+    "Python"
+   ],
+   "preferred_skills": [
+    "Data Visualization",
+    "Pandas",
+    "Matplotlib"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "statistics"
+   ],
+   "jd_text": "Stellarfold AI (Artificial Intelligence, Kolkata, On-site) is hiring a Junior Statistical Analyst. Required skills: Statistics, Data Analysis, Excel, Python. Preferred skills: Data Visualization, Pandas, Matplotlib. Minimum experience: 1 years. Applies statistical methods to measure, test and explain patterns in data."
+  },
+  {
+   "id": "P066",
+   "company": "Bramble Health Records",
+   "industry": "Health Technology",
+   "role": "Statistical Analyst",
+   "title": "Statistical Analyst",
+   "level": "Mid-level",
+   "city": "Kolkata",
+   "mode": "On-site",
+   "min_years": 2,
+   "required_skills": [
+    "Statistics",
+    "Data Analysis",
+    "Excel",
+    "Python",
+    "Tableau"
+   ],
+   "preferred_skills": [
+    "Data Visualization",
+    "Matplotlib",
+    "SQL"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "statistics"
+   ],
+   "jd_text": "Bramble Health Records (Health Technology, Kolkata, On-site) is hiring a Statistical Analyst. Required skills: Statistics, Data Analysis, Excel, Python, Tableau. Preferred skills: Data Visualization, Matplotlib, SQL. Minimum experience: 2 years. Applies statistical methods to measure, test and explain patterns in data."
+  },
+  {
+   "id": "P067",
+   "company": "Quillstone Labs",
+   "industry": "Software Products",
+   "role": "Statistical Analyst",
+   "title": "Statistical Analyst",
+   "level": "Mid-level",
+   "city": "Hyderabad",
+   "mode": "Hybrid",
+   "min_years": 3,
+   "required_skills": [
+    "Statistics",
+    "Data Analysis",
+    "Excel",
+    "Python",
+    "Tableau"
+   ],
+   "preferred_skills": [
+    "NumPy",
+    "Data Visualization"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "statistics"
+   ],
+   "jd_text": "Quillstone Labs (Software Products, Hyderabad, Hybrid) is hiring a Statistical Analyst. Required skills: Statistics, Data Analysis, Excel, Python, Tableau. Preferred skills: NumPy, Data Visualization. Minimum experience: 3 years. Applies statistical methods to measure, test and explain patterns in data."
+  },
+  {
+   "id": "P068",
+   "company": "Harborlight Insurance Tech",
+   "industry": "Insurance Technology",
+   "role": "Data Quality Analyst",
+   "title": "Fresher Data Quality Analyst",
+   "level": "Fresher",
+   "city": "Ahmedabad",
+   "mode": "Remote",
+   "min_years": 0,
+   "required_skills": [
+    "Data Cleaning",
+    "SQL",
+    "Excel",
+    "Data Analysis"
+   ],
+   "preferred_skills": [
+    "ETL",
+    "Power BI",
+    "Pandas",
+    "Python"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Harborlight Insurance Tech (Insurance Technology, Ahmedabad, Remote) is hiring a Fresher Data Quality Analyst. Required skills: Data Cleaning, SQL, Excel, Data Analysis. Preferred skills: ETL, Power BI, Pandas, Python. Minimum experience: 0 years. Checks data for errors and inconsistencies and defines rules to keep it reliable."
+  },
+  {
+   "id": "P069",
+   "company": "Wavecrest Mobility",
+   "industry": "Mobility Technology",
+   "role": "Data Quality Analyst",
+   "title": "Junior Data Quality Analyst",
+   "level": "Junior",
+   "city": "Bengaluru",
+   "mode": "Hybrid",
+   "min_years": 1,
+   "required_skills": [
+    "Data Cleaning",
+    "SQL",
+    "Excel",
+    "Data Analysis"
+   ],
+   "preferred_skills": [
+    "Power BI",
+    "Pandas"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Wavecrest Mobility (Mobility Technology, Bengaluru, Hybrid) is hiring a Junior Data Quality Analyst. Required skills: Data Cleaning, SQL, Excel, Data Analysis. Preferred skills: Power BI, Pandas. Minimum experience: 1 years. Checks data for errors and inconsistencies and defines rules to keep it reliable."
+  },
+  {
+   "id": "P070",
+   "company": "Pinecrest Software",
+   "industry": "Software Services",
+   "role": "Data Quality Analyst",
+   "title": "Data Quality Analyst",
+   "level": "Mid-level",
+   "city": "Pune",
+   "mode": "On-site",
+   "min_years": 2,
+   "required_skills": [
+    "Data Cleaning",
+    "SQL",
+    "Excel",
+    "Data Analysis",
+    "ETL"
+   ],
+   "preferred_skills": [
+    "Power BI",
+    "Python"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Pinecrest Software (Software Services, Pune, On-site) is hiring a Data Quality Analyst. Required skills: Data Cleaning, SQL, Excel, Data Analysis, ETL. Preferred skills: Power BI, Python. Minimum experience: 2 years. Checks data for errors and inconsistencies and defines rules to keep it reliable."
+  },
+  {
+   "id": "P071",
+   "company": "Mosaic Learning",
+   "industry": "Education Technology",
+   "role": "Data Quality Analyst",
+   "title": "Data Quality Analyst",
+   "level": "Mid-level",
+   "city": "Mumbai",
+   "mode": "Hybrid",
+   "min_years": 3,
+   "required_skills": [
+    "Data Cleaning",
+    "SQL",
+    "Excel",
+    "Data Analysis",
+    "Tableau"
+   ],
+   "preferred_skills": [
+    "Power BI",
+    "Pandas",
+    "ETL"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Mosaic Learning (Education Technology, Mumbai, Hybrid) is hiring a Data Quality Analyst. Required skills: Data Cleaning, SQL, Excel, Data Analysis, Tableau. Preferred skills: Power BI, Pandas, ETL. Minimum experience: 3 years. Checks data for errors and inconsistencies and defines rules to keep it reliable."
+  },
+  {
+   "id": "P072",
+   "company": "Opaline Payments",
+   "industry": "Payments",
+   "role": "Data Scientist",
+   "title": "Fresher Data Scientist",
+   "level": "Fresher",
+   "city": "Gurugram",
+   "mode": "On-site",
+   "min_years": 0,
+   "required_skills": [
+    "Python",
+    "Machine Learning",
+    "Statistics",
+    "Pandas",
+    "scikit-learn",
+    "SQL"
+   ],
+   "preferred_skills": [
+    "Matplotlib",
+    "NumPy",
+    "Spark"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Opaline Payments (Payments, Gurugram, On-site) is hiring a Fresher Data Scientist. Required skills: Python, Machine Learning, Statistics, Pandas, scikit-learn, SQL. Preferred skills: Matplotlib, NumPy, Spark. Minimum experience: 0 years. Builds predictive models and analyses to solve business problems."
+  },
+  {
+   "id": "P073",
+   "company": "Cardinal Data Works",
+   "industry": "Data Services",
+   "role": "Data Scientist",
+   "title": "Junior Data Scientist",
+   "level": "Junior",
+   "city": "Jaipur",
+   "mode": "Hybrid",
+   "min_years": 1,
+   "required_skills": [
+    "Machine Learning",
+    "Statistics",
+    "Pandas",
+    "scikit-learn",
+    "SQL"
+   ],
+   "preferred_skills": [
+    "Deep Learning",
+    "Data Visualization",
+    "Spark",
+    "Matplotlib"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Cardinal Data Works (Data Services, Jaipur, Hybrid) is hiring a Junior Data Scientist. Required skills: Machine Learning, Statistics, Pandas, scikit-learn, SQL. Preferred skills: Deep Learning, Data Visualization, Spark, Matplotlib. Minimum experience: 1 years. Builds predictive models and analyses to solve business problems."
+  },
+  {
+   "id": "P074",
+   "company": "Nimbus Harbor",
+   "industry": "Cloud Services",
+   "role": "Data Scientist",
+   "title": "Data Scientist",
+   "level": "Mid-level",
+   "city": "Ahmedabad",
+   "mode": "Hybrid",
+   "min_years": 2,
+   "required_skills": [
+    "Python",
+    "Machine Learning",
+    "Statistics",
+    "Pandas",
+    "SQL",
+    "Deep Learning"
+   ],
+   "preferred_skills": [
+    "Spark",
+    "Data Visualization",
+    "NumPy",
+    "Matplotlib"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Nimbus Harbor (Cloud Services, Ahmedabad, Hybrid) is hiring a Data Scientist. Required skills: Python, Machine Learning, Statistics, Pandas, SQL, Deep Learning. Preferred skills: Spark, Data Visualization, NumPy, Matplotlib. Minimum experience: 2 years. Builds predictive models and analyses to solve business problems."
+  },
+  {
+   "id": "P075",
+   "company": "Tidewater Travel Tech",
+   "industry": "Travel Technology",
+   "role": "Data Scientist",
+   "title": "Data Scientist",
+   "level": "Mid-level",
+   "city": "Gurugram",
+   "mode": "On-site",
+   "min_years": 3,
+   "required_skills": [
+    "Python",
+    "Machine Learning",
+    "Statistics",
+    "Pandas",
+    "SQL",
+    "Docker"
+   ],
+   "preferred_skills": [
+    "Matplotlib",
+    "Data Visualization"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Tidewater Travel Tech (Travel Technology, Gurugram, On-site) is hiring a Data Scientist. Required skills: Python, Machine Learning, Statistics, Pandas, SQL, Docker. Preferred skills: Matplotlib, Data Visualization. Minimum experience: 3 years. Builds predictive models and analyses to solve business problems."
+  },
+  {
+   "id": "P076",
+   "company": "Thistle Robotics",
+   "industry": "Robotics",
+   "role": "Data Scientist",
+   "title": "Fresher Data Scientist",
+   "level": "Fresher",
+   "city": "Hyderabad",
+   "mode": "Remote",
+   "min_years": 0,
+   "required_skills": [
+    "Python",
+    "Machine Learning",
+    "Statistics",
+    "scikit-learn",
+    "SQL"
+   ],
+   "preferred_skills": [
+    "Data Visualization",
+    "Deep Learning",
+    "NumPy"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Thistle Robotics (Robotics, Hyderabad, Remote) is hiring a Fresher Data Scientist. Required skills: Python, Machine Learning, Statistics, scikit-learn, SQL. Preferred skills: Data Visualization, Deep Learning, NumPy. Minimum experience: 0 years. Builds predictive models and analyses to solve business problems."
+  },
+  {
+   "id": "P077",
+   "company": "Zephyr Quant Labs",
+   "industry": "Quantitative Research",
+   "role": "Data Engineer",
+   "title": "Fresher Data Engineer",
+   "level": "Fresher",
+   "city": "Remote (India)",
+   "mode": "Remote",
+   "min_years": 0,
+   "required_skills": [
+    "Python",
+    "SQL",
+    "ETL",
+    "Database Design"
+   ],
+   "preferred_skills": [
+    "Docker",
+    "Spark",
+    "AWS",
+    "Linux"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Zephyr Quant Labs (Quantitative Research, Remote (India), Remote) is hiring a Fresher Data Engineer. Required skills: Python, SQL, ETL, Database Design. Preferred skills: Docker, Spark, AWS, Linux. Minimum experience: 0 years. Builds and maintains the pipelines that move and prepare data for analysis."
+  },
+  {
+   "id": "P078",
+   "company": "Quillstone Labs",
+   "industry": "Software Products",
+   "role": "Data Engineer",
+   "title": "Junior Data Engineer",
+   "level": "Junior",
+   "city": "Kolkata",
+   "mode": "Remote",
+   "min_years": 1,
+   "required_skills": [
+    "Python",
+    "SQL",
+    "ETL",
+    "Database Design"
+   ],
+   "preferred_skills": [
+    "Kafka",
+    "Linux",
+    "AWS"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Quillstone Labs (Software Products, Kolkata, Remote) is hiring a Junior Data Engineer. Required skills: Python, SQL, ETL, Database Design. Preferred skills: Kafka, Linux, AWS. Minimum experience: 1 years. Builds and maintains the pipelines that move and prepare data for analysis."
+  },
+  {
+   "id": "P079",
+   "company": "Solace Retail Systems",
+   "industry": "Retail Technology",
+   "role": "Data Engineer",
+   "title": "Data Engineer",
+   "level": "Mid-level",
+   "city": "Pune",
+   "mode": "Remote",
+   "min_years": 2,
+   "required_skills": [
+    "Python",
+    "SQL",
+    "ETL",
+    "Database Design",
+    "Linux"
+   ],
+   "preferred_skills": [
+    "Spark",
+    "Docker"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Solace Retail Systems (Retail Technology, Pune, Remote) is hiring a Data Engineer. Required skills: Python, SQL, ETL, Database Design, Linux. Preferred skills: Spark, Docker. Minimum experience: 2 years. Builds and maintains the pipelines that move and prepare data for analysis."
+  },
+  {
+   "id": "P080",
+   "company": "Quantico Bridge Systems",
+   "industry": "Enterprise Software",
+   "role": "Data Engineer",
+   "title": "Data Engineer",
+   "level": "Mid-level",
+   "city": "Jaipur",
+   "mode": "Remote",
+   "min_years": 3,
+   "required_skills": [
+    "Python",
+    "SQL",
+    "ETL",
+    "Database Design",
+    "Linux"
+   ],
+   "preferred_skills": [
+    "Docker"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Quantico Bridge Systems (Enterprise Software, Jaipur, Remote) is hiring a Data Engineer. Required skills: Python, SQL, ETL, Database Design, Linux. Preferred skills: Docker. Minimum experience: 3 years. Builds and maintains the pipelines that move and prepare data for analysis."
+  },
+  {
+   "id": "P081",
+   "company": "Lantern Security Services",
+   "industry": "IT Services",
+   "role": "Big Data Engineer",
+   "title": "Fresher Big Data Engineer",
+   "level": "Fresher",
+   "city": "Remote (India)",
+   "mode": "Remote",
+   "min_years": 0,
+   "required_skills": [
+    "Hadoop",
+    "Python",
+    "SQL",
+    "ETL"
+   ],
+   "preferred_skills": [
+    "Java",
+    "AWS"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Lantern Security Services (IT Services, Remote (India), Remote) is hiring a Fresher Big Data Engineer. Required skills: Hadoop, Python, SQL, ETL. Preferred skills: Java, AWS. Minimum experience: 0 years. Processes very large datasets with distributed tools such as Spark and Hadoop."
+  },
+  {
+   "id": "P082",
+   "company": "Auralis Health Tech",
+   "industry": "Health Technology",
+   "role": "Big Data Engineer",
+   "title": "Junior Big Data Engineer",
+   "level": "Junior",
+   "city": "Gurugram",
+   "mode": "On-site",
+   "min_years": 1,
+   "required_skills": [
+    "Spark",
+    "Hadoop",
+    "Python",
+    "SQL",
+    "ETL"
+   ],
+   "preferred_skills": [
+    "Linux",
+    "Docker",
+    "Kafka"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Auralis Health Tech (Health Technology, Gurugram, On-site) is hiring a Junior Big Data Engineer. Required skills: Spark, Hadoop, Python, SQL, ETL. Preferred skills: Linux, Docker, Kafka. Minimum experience: 1 years. Processes very large datasets with distributed tools such as Spark and Hadoop."
+  },
+  {
+   "id": "P083",
+   "company": "Cinder & Oak Software",
+   "industry": "Software Services",
+   "role": "Big Data Engineer",
+   "title": "Big Data Engineer",
+   "level": "Mid-level",
+   "city": "Ahmedabad",
+   "mode": "Hybrid",
+   "min_years": 2,
+   "required_skills": [
+    "Hadoop",
+    "Python",
+    "SQL",
+    "ETL",
+    "Kafka"
+   ],
+   "preferred_skills": [
+    "Java",
+    "Linux"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Cinder & Oak Software (Software Services, Ahmedabad, Hybrid) is hiring a Big Data Engineer. Required skills: Hadoop, Python, SQL, ETL, Kafka. Preferred skills: Java, Linux. Minimum experience: 2 years. Processes very large datasets with distributed tools such as Spark and Hadoop."
+  },
+  {
+   "id": "P084",
+   "company": "Thistle Robotics",
+   "industry": "Robotics",
+   "role": "Big Data Engineer",
+   "title": "Big Data Engineer",
+   "level": "Mid-level",
+   "city": "Chennai",
+   "mode": "Hybrid",
+   "min_years": 3,
+   "required_skills": [
+    "Spark",
+    "Hadoop",
+    "Python",
+    "SQL",
+    "ETL",
+    "Kafka"
+   ],
+   "preferred_skills": [
+    "AWS",
+    "Docker",
+    "Linux"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Thistle Robotics (Robotics, Chennai, Hybrid) is hiring a Big Data Engineer. Required skills: Spark, Hadoop, Python, SQL, ETL, Kafka. Preferred skills: AWS, Docker, Linux. Minimum experience: 3 years. Processes very large datasets with distributed tools such as Spark and Hadoop."
+  },
+  {
+   "id": "P085",
+   "company": "Bluepeak Cloud",
+   "industry": "Cloud Services",
+   "role": "ETL Developer",
+   "title": "Fresher ETL Developer",
+   "level": "Fresher",
+   "city": "Jaipur",
+   "mode": "On-site",
+   "min_years": 0,
+   "required_skills": [
+    "ETL",
+    "SQL",
+    "Database Design",
+    "Data Cleaning"
+   ],
+   "preferred_skills": [
+    "Excel",
+    "Azure"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Bluepeak Cloud (Cloud Services, Jaipur, On-site) is hiring a Fresher ETL Developer. Required skills: ETL, SQL, Database Design, Data Cleaning. Preferred skills: Excel, Azure. Minimum experience: 0 years. Designs jobs that extract, transform and load data between systems."
+  },
+  {
+   "id": "P086",
+   "company": "Paperkite Media",
+   "industry": "Media",
+   "role": "ETL Developer",
+   "title": "Junior ETL Developer",
+   "level": "Junior",
+   "city": "Mumbai",
+   "mode": "Hybrid",
+   "min_years": 1,
+   "required_skills": [
+    "ETL",
+    "SQL",
+    "Database Design",
+    "Data Cleaning"
+   ],
+   "preferred_skills": [
+    "Azure",
+    "MySQL"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Paperkite Media (Media, Mumbai, Hybrid) is hiring a Junior ETL Developer. Required skills: ETL, SQL, Database Design, Data Cleaning. Preferred skills: Azure, MySQL. Minimum experience: 1 years. Designs jobs that extract, transform and load data between systems."
+  },
+  {
+   "id": "P087",
+   "company": "Redwillow Logistics",
+   "industry": "Logistics",
+   "role": "ETL Developer",
+   "title": "ETL Developer",
+   "level": "Mid-level",
+   "city": "Pune",
+   "mode": "On-site",
+   "min_years": 2,
+   "required_skills": [
+    "ETL",
+    "SQL",
+    "Database Design",
+    "Data Cleaning",
+    "Kafka"
+   ],
+   "preferred_skills": [
+    "MySQL",
+    "Azure",
+    "PostgreSQL",
+    "Python"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Redwillow Logistics (Logistics, Pune, On-site) is hiring a ETL Developer. Required skills: ETL, SQL, Database Design, Data Cleaning, Kafka. Preferred skills: MySQL, Azure, PostgreSQL, Python. Minimum experience: 2 years. Designs jobs that extract, transform and load data between systems."
+  },
+  {
+   "id": "P088",
+   "company": "Moonrise Studios",
+   "industry": "Gaming",
+   "role": "ETL Developer",
+   "title": "ETL Developer",
+   "level": "Mid-level",
+   "city": "Pune",
+   "mode": "Hybrid",
+   "min_years": 3,
+   "required_skills": [
+    "ETL",
+    "SQL",
+    "Database Design",
+    "Data Cleaning",
+    "Docker"
+   ],
+   "preferred_skills": [
+    "Excel",
+    "PostgreSQL",
+    "Azure",
+    "Python"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Moonrise Studios (Gaming, Pune, Hybrid) is hiring a ETL Developer. Required skills: ETL, SQL, Database Design, Data Cleaning, Docker. Preferred skills: Excel, PostgreSQL, Azure, Python. Minimum experience: 3 years. Designs jobs that extract, transform and load data between systems."
+  },
+  {
+   "id": "P089",
+   "company": "Solace Retail Systems",
+   "industry": "Retail Technology",
+   "role": "Database Developer",
+   "title": "Fresher Database Developer",
+   "level": "Fresher",
+   "city": "Jaipur",
+   "mode": "Hybrid",
+   "min_years": 0,
+   "required_skills": [
+    "SQL",
+    "Database Design",
+    "MySQL",
+    "PostgreSQL"
+   ],
+   "preferred_skills": [
+    "Redis",
+    "ETL",
+    "Python",
+    "SQLite"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Solace Retail Systems (Retail Technology, Jaipur, Hybrid) is hiring a Fresher Database Developer. Required skills: SQL, Database Design, MySQL, PostgreSQL. Preferred skills: Redis, ETL, Python, SQLite. Minimum experience: 0 years. Designs schemas and writes queries and procedures for relational databases."
+  },
+  {
+   "id": "P090",
+   "company": "Quantico Bridge Systems",
+   "industry": "Enterprise Software",
+   "role": "Database Developer",
+   "title": "Junior Database Developer",
+   "level": "Junior",
+   "city": "Remote (India)",
+   "mode": "Remote",
+   "min_years": 1,
+   "required_skills": [
+    "SQL",
+    "Database Design",
+    "MySQL",
+    "PostgreSQL"
+   ],
+   "preferred_skills": [
+    "SQLite",
+    "MongoDB",
+    "Python"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Quantico Bridge Systems (Enterprise Software, Remote (India), Remote) is hiring a Junior Database Developer. Required skills: SQL, Database Design, MySQL, PostgreSQL. Preferred skills: SQLite, MongoDB, Python. Minimum experience: 1 years. Designs schemas and writes queries and procedures for relational databases."
+  },
+  {
+   "id": "P091",
+   "company": "Wavecrest Mobility",
+   "industry": "Mobility Technology",
+   "role": "Database Developer",
+   "title": "Database Developer",
+   "level": "Mid-level",
+   "city": "Mumbai",
+   "mode": "Remote",
+   "min_years": 2,
+   "required_skills": [
+    "SQL",
+    "Database Design",
+    "MySQL",
+    "PostgreSQL",
+    "Docker"
+   ],
+   "preferred_skills": [
+    "Redis",
+    "Python",
+    "SQLite"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Wavecrest Mobility (Mobility Technology, Mumbai, Remote) is hiring a Database Developer. Required skills: SQL, Database Design, MySQL, PostgreSQL, Docker. Preferred skills: Redis, Python, SQLite. Minimum experience: 2 years. Designs schemas and writes queries and procedures for relational databases."
+  },
+  {
+   "id": "P092",
+   "company": "Veridian Analytics",
+   "industry": "Analytics",
+   "role": "Database Developer",
+   "title": "Database Developer",
+   "level": "Mid-level",
+   "city": "Delhi",
+   "mode": "On-site",
+   "min_years": 3,
+   "required_skills": [
+    "SQL",
+    "Database Design",
+    "MySQL",
+    "PostgreSQL",
+    "AWS"
+   ],
+   "preferred_skills": [
+    "ETL",
+    "Python"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Veridian Analytics (Analytics, Delhi, On-site) is hiring a Database Developer. Required skills: SQL, Database Design, MySQL, PostgreSQL, AWS. Preferred skills: ETL, Python. Minimum experience: 3 years. Designs schemas and writes queries and procedures for relational databases."
+  },
+  {
+   "id": "P093",
+   "company": "Sagebrook AgriTech",
+   "industry": "Agriculture Technology",
+   "role": "NoSQL Database Engineer",
+   "title": "Fresher NoSQL Database Engineer",
+   "level": "Fresher",
+   "city": "Dehradun",
+   "mode": "Remote",
+   "min_years": 0,
+   "required_skills": [
+    "MongoDB",
+    "NoSQL",
+    "SQL",
+    "Database Design"
+   ],
+   "preferred_skills": [
+    "Linux",
+    "Redis",
+    "Python"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Sagebrook AgriTech (Agriculture Technology, Dehradun, Remote) is hiring a Fresher NoSQL Database Engineer. Required skills: MongoDB, NoSQL, SQL, Database Design. Preferred skills: Linux, Redis, Python. Minimum experience: 0 years. Designs and tunes document and key-value databases alongside relational ones."
+  },
+  {
+   "id": "P094",
+   "company": "Brightmoor Public Systems",
+   "industry": "Public Sector Technology",
+   "role": "NoSQL Database Engineer",
+   "title": "Junior NoSQL Database Engineer",
+   "level": "Junior",
+   "city": "Chennai",
+   "mode": "On-site",
+   "min_years": 1,
+   "required_skills": [
+    "MongoDB",
+    "NoSQL",
+    "SQL",
+    "Database Design"
+   ],
+   "preferred_skills": [
+    "Linux",
+    "Redis"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Brightmoor Public Systems (Public Sector Technology, Chennai, On-site) is hiring a Junior NoSQL Database Engineer. Required skills: MongoDB, NoSQL, SQL, Database Design. Preferred skills: Linux, Redis. Minimum experience: 1 years. Designs and tunes document and key-value databases alongside relational ones."
+  },
+  {
+   "id": "P095",
+   "company": "Ashgrove CRM",
+   "industry": "Customer Software",
+   "role": "NoSQL Database Engineer",
+   "title": "NoSQL Database Engineer",
+   "level": "Mid-level",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "min_years": 2,
+   "required_skills": [
+    "MongoDB",
+    "NoSQL",
+    "SQL",
+    "Database Design",
+    "AWS"
+   ],
+   "preferred_skills": [
+    "Linux",
+    "Docker",
+    "Python"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Ashgrove CRM (Customer Software, Hyderabad, On-site) is hiring a NoSQL Database Engineer. Required skills: MongoDB, NoSQL, SQL, Database Design, AWS. Preferred skills: Linux, Docker, Python. Minimum experience: 2 years. Designs and tunes document and key-value databases alongside relational ones."
+  },
+  {
+   "id": "P096",
+   "company": "Nimbus Harbor",
+   "industry": "Cloud Services",
+   "role": "NoSQL Database Engineer",
+   "title": "NoSQL Database Engineer",
+   "level": "Mid-level",
+   "city": "Mumbai",
+   "mode": "Hybrid",
+   "min_years": 3,
+   "required_skills": [
+    "MongoDB",
+    "NoSQL",
+    "SQL",
+    "Database Design",
+    "Docker"
+   ],
+   "preferred_skills": [
+    "Redis",
+    "Linux",
+    "Python"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Nimbus Harbor (Cloud Services, Mumbai, Hybrid) is hiring a NoSQL Database Engineer. Required skills: MongoDB, NoSQL, SQL, Database Design, Docker. Preferred skills: Redis, Linux, Python. Minimum experience: 3 years. Designs and tunes document and key-value databases alongside relational ones."
+  },
+  {
+   "id": "P097",
+   "company": "Marrow Bio Informatics",
+   "industry": "Bio Informatics",
+   "role": "Machine Learning Engineer",
+   "title": "Fresher Machine Learning Engineer",
+   "level": "Fresher",
+   "city": "Bengaluru",
+   "mode": "Remote",
+   "min_years": 0,
+   "required_skills": [
+    "Python",
+    "Machine Learning",
+    "scikit-learn",
+    "Pandas",
+    "NumPy",
+    "Git"
+   ],
+   "preferred_skills": [
+    "PyTorch",
+    "AWS",
+    "Deep Learning"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Marrow Bio Informatics (Bio Informatics, Bengaluru, Remote) is hiring a Fresher Machine Learning Engineer. Required skills: Python, Machine Learning, scikit-learn, Pandas, NumPy, Git. Preferred skills: PyTorch, AWS, Deep Learning. Minimum experience: 0 years. Trains, evaluates and ships machine learning models."
+  },
+  {
+   "id": "P098",
+   "company": "Bramble Health Records",
+   "industry": "Health Technology",
+   "role": "Machine Learning Engineer",
+   "title": "Junior Machine Learning Engineer",
+   "level": "Junior",
+   "city": "Hyderabad",
+   "mode": "Remote",
+   "min_years": 1,
+   "required_skills": [
+    "Python",
+    "Machine Learning",
+    "Pandas",
+    "NumPy",
+    "Git"
+   ],
+   "preferred_skills": [
+    "AWS",
+    "Deep Learning",
+    "PyTorch"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Bramble Health Records (Health Technology, Hyderabad, Remote) is hiring a Junior Machine Learning Engineer. Required skills: Python, Machine Learning, Pandas, NumPy, Git. Preferred skills: AWS, Deep Learning, PyTorch. Minimum experience: 1 years. Trains, evaluates and ships machine learning models."
+  },
+  {
+   "id": "P099",
+   "company": "Quillstone Labs",
+   "industry": "Software Products",
+   "role": "Machine Learning Engineer",
+   "title": "Machine Learning Engineer",
+   "level": "Mid-level",
+   "city": "Mumbai",
+   "mode": "Hybrid",
+   "min_years": 2,
+   "required_skills": [
+    "Machine Learning",
+    "scikit-learn",
+    "Pandas",
+    "NumPy",
+    "Git",
+    "Docker"
+   ],
+   "preferred_skills": [
+    "Deep Learning",
+    "PyTorch",
+    "TensorFlow"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Quillstone Labs (Software Products, Mumbai, Hybrid) is hiring a Machine Learning Engineer. Required skills: Machine Learning, scikit-learn, Pandas, NumPy, Git, Docker. Preferred skills: Deep Learning, PyTorch, TensorFlow. Minimum experience: 2 years. Trains, evaluates and ships machine learning models."
+  },
+  {
+   "id": "P100",
+   "company": "Ironvale Manufacturing Tech",
+   "industry": "Manufacturing Technology",
+   "role": "Machine Learning Engineer",
+   "title": "Machine Learning Engineer",
+   "level": "Mid-level",
+   "city": "Noida",
+   "mode": "Hybrid",
+   "min_years": 3,
+   "required_skills": [
+    "Python",
+    "Machine Learning",
+    "scikit-learn",
+    "Pandas",
+    "NumPy",
+    "Git",
+    "Linux"
+   ],
+   "preferred_skills": [
+    "Docker",
+    "AWS",
+    "Deep Learning"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Ironvale Manufacturing Tech (Manufacturing Technology, Noida, Hybrid) is hiring a Machine Learning Engineer. Required skills: Python, Machine Learning, scikit-learn, Pandas, NumPy, Git, Linux. Preferred skills: Docker, AWS, Deep Learning. Minimum experience: 3 years. Trains, evaluates and ships machine learning models."
+  },
+  {
+   "id": "P101",
+   "company": "Quantico Bridge Systems",
+   "industry": "Enterprise Software",
+   "role": "Machine Learning Engineer",
+   "title": "Fresher Machine Learning Engineer",
+   "level": "Fresher",
+   "city": "Delhi",
+   "mode": "Remote",
+   "min_years": 0,
+   "required_skills": [
+    "Python",
+    "Machine Learning",
+    "scikit-learn",
+    "Pandas",
+    "Git"
+   ],
+   "preferred_skills": [
+    "Deep Learning",
+    "AWS",
+    "PyTorch"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Quantico Bridge Systems (Enterprise Software, Delhi, Remote) is hiring a Fresher Machine Learning Engineer. Required skills: Python, Machine Learning, scikit-learn, Pandas, Git. Preferred skills: Deep Learning, AWS, PyTorch. Minimum experience: 0 years. Trains, evaluates and ships machine learning models."
+  },
+  {
+   "id": "P102",
+   "company": "Fennel Foods Digital",
+   "industry": "Food Technology",
+   "role": "Junior ML Engineer",
+   "title": "Fresher Junior ML Engineer",
+   "level": "Fresher",
+   "city": "Hyderabad",
+   "mode": "Hybrid",
+   "min_years": 0,
+   "required_skills": [
+    "Python",
+    "Machine Learning",
+    "Pandas",
+    "NumPy"
+   ],
+   "preferred_skills": [
+    "Git",
+    "Statistics",
+    "Deep Learning"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Fennel Foods Digital (Food Technology, Hyderabad, Hybrid) is hiring a Fresher Junior ML Engineer. Required skills: Python, Machine Learning, Pandas, NumPy. Preferred skills: Git, Statistics, Deep Learning. Minimum experience: 0 years. Entry-level role supporting model building, data preparation and experiments."
+  },
+  {
+   "id": "P103",
+   "company": "Pinecrest Software",
+   "industry": "Software Services",
+   "role": "Junior ML Engineer",
+   "title": "Junior Junior ML Engineer",
+   "level": "Junior",
+   "city": "Kolkata",
+   "mode": "Remote",
+   "min_years": 1,
+   "required_skills": [
+    "Python",
+    "Machine Learning",
+    "Pandas",
+    "NumPy"
+   ],
+   "preferred_skills": [
+    "Statistics",
+    "Git",
+    "scikit-learn"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Pinecrest Software (Software Services, Kolkata, Remote) is hiring a Junior Junior ML Engineer. Required skills: Python, Machine Learning, Pandas, NumPy. Preferred skills: Statistics, Git, scikit-learn. Minimum experience: 1 years. Entry-level role supporting model building, data preparation and experiments."
+  },
+  {
+   "id": "P104",
+   "company": "Auralis Health Tech",
+   "industry": "Health Technology",
+   "role": "Junior ML Engineer",
+   "title": "Junior ML Engineer",
+   "level": "Mid-level",
+   "city": "Delhi",
+   "mode": "Hybrid",
+   "min_years": 2,
+   "required_skills": [
+    "Python",
+    "Machine Learning",
+    "Pandas",
+    "NumPy",
+    "Linux"
+   ],
+   "preferred_skills": [
+    "scikit-learn",
+    "Git",
+    "Deep Learning"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Auralis Health Tech (Health Technology, Delhi, Hybrid) is hiring a Junior ML Engineer. Required skills: Python, Machine Learning, Pandas, NumPy, Linux. Preferred skills: scikit-learn, Git, Deep Learning. Minimum experience: 2 years. Entry-level role supporting model building, data preparation and experiments."
+  },
+  {
+   "id": "P105",
+   "company": "Harborlight Insurance Tech",
+   "industry": "Insurance Technology",
+   "role": "Junior ML Engineer",
+   "title": "Junior ML Engineer",
+   "level": "Mid-level",
+   "city": "Hyderabad",
+   "mode": "Hybrid",
+   "min_years": 3,
+   "required_skills": [
+    "Python",
+    "Machine Learning",
+    "Pandas",
+    "NumPy",
+    "Docker"
+   ],
+   "preferred_skills": [
+    "Statistics",
+    "scikit-learn",
+    "Git",
+    "Deep Learning"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Harborlight Insurance Tech (Insurance Technology, Hyderabad, Hybrid) is hiring a Junior ML Engineer. Required skills: Python, Machine Learning, Pandas, NumPy, Docker. Preferred skills: Statistics, scikit-learn, Git, Deep Learning. Minimum experience: 3 years. Entry-level role supporting model building, data preparation and experiments."
+  },
+  {
+   "id": "P106",
+   "company": "Moonrise Studios",
+   "industry": "Gaming",
+   "role": "Deep Learning Engineer",
+   "title": "Fresher Deep Learning Engineer",
+   "level": "Fresher",
+   "city": "Kolkata",
+   "mode": "Hybrid",
+   "min_years": 0,
+   "required_skills": [
+    "Python",
+    "TensorFlow",
+    "PyTorch",
+    "NumPy"
+   ],
+   "preferred_skills": [
+    "NLP",
+    "Git",
+    "Linux"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Moonrise Studios (Gaming, Kolkata, Hybrid) is hiring a Fresher Deep Learning Engineer. Required skills: Python, TensorFlow, PyTorch, NumPy. Preferred skills: NLP, Git, Linux. Minimum experience: 0 years. Builds and trains neural networks for vision, language or other tasks."
+  },
+  {
+   "id": "P107",
+   "company": "Cobaltway Digital",
+   "industry": "Digital Agency",
+   "role": "Deep Learning Engineer",
+   "title": "Junior Deep Learning Engineer",
+   "level": "Junior",
+   "city": "Ahmedabad",
+   "mode": "On-site",
+   "min_years": 1,
+   "required_skills": [
+    "Python",
+    "Deep Learning",
+    "TensorFlow",
+    "PyTorch",
+    "NumPy"
+   ],
+   "preferred_skills": [
+    "Docker",
+    "Computer Vision"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Cobaltway Digital (Digital Agency, Ahmedabad, On-site) is hiring a Junior Deep Learning Engineer. Required skills: Python, Deep Learning, TensorFlow, PyTorch, NumPy. Preferred skills: Docker, Computer Vision. Minimum experience: 1 years. Builds and trains neural networks for vision, language or other tasks."
+  },
+  {
+   "id": "P108",
+   "company": "Tidewater Travel Tech",
+   "industry": "Travel Technology",
+   "role": "Deep Learning Engineer",
+   "title": "Deep Learning Engineer",
+   "level": "Mid-level",
+   "city": "Hyderabad",
+   "mode": "Remote",
+   "min_years": 2,
+   "required_skills": [
+    "Python",
+    "Deep Learning",
+    "TensorFlow",
+    "PyTorch",
+    "NumPy",
+    "Docker"
+   ],
+   "preferred_skills": [
+    "Git"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Tidewater Travel Tech (Travel Technology, Hyderabad, Remote) is hiring a Deep Learning Engineer. Required skills: Python, Deep Learning, TensorFlow, PyTorch, NumPy, Docker. Preferred skills: Git. Minimum experience: 2 years. Builds and trains neural networks for vision, language or other tasks."
+  },
+  {
+   "id": "P109",
+   "company": "Stellarfold AI",
+   "industry": "Artificial Intelligence",
+   "role": "Deep Learning Engineer",
+   "title": "Deep Learning Engineer",
+   "level": "Mid-level",
+   "city": "Ahmedabad",
+   "mode": "Hybrid",
+   "min_years": 3,
+   "required_skills": [
+    "Python",
+    "Deep Learning",
+    "TensorFlow",
+    "PyTorch",
+    "NumPy",
+    "AWS"
+   ],
+   "preferred_skills": [
+    "Computer Vision",
+    "Docker"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Stellarfold AI (Artificial Intelligence, Ahmedabad, Hybrid) is hiring a Deep Learning Engineer. Required skills: Python, Deep Learning, TensorFlow, PyTorch, NumPy, AWS. Preferred skills: Computer Vision, Docker. Minimum experience: 3 years. Builds and trains neural networks for vision, language or other tasks."
+  },
+  {
+   "id": "P110",
+   "company": "Orbitline Technologies",
+   "industry": "Logistics Technology",
+   "role": "NLP Engineer",
+   "title": "Fresher NLP Engineer",
+   "level": "Fresher",
+   "city": "Gurugram",
+   "mode": "On-site",
+   "min_years": 0,
+   "required_skills": [
+    "Python",
+    "NLP",
+    "spaCy",
+    "Machine Learning"
+   ],
+   "preferred_skills": [
+    "PyTorch",
+    "Pandas",
+    "Git"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Orbitline Technologies (Logistics Technology, Gurugram, On-site) is hiring a Fresher NLP Engineer. Required skills: Python, NLP, spaCy, Machine Learning. Preferred skills: PyTorch, Pandas, Git. Minimum experience: 0 years. Builds systems that read and understand text, such as classifiers and information extractors."
+  },
+  {
+   "id": "P111",
+   "company": "Ironvale Manufacturing Tech",
+   "industry": "Manufacturing Technology",
+   "role": "NLP Engineer",
+   "title": "Junior NLP Engineer",
+   "level": "Junior",
+   "city": "Kolkata",
+   "mode": "Remote",
+   "min_years": 1,
+   "required_skills": [
+    "Python",
+    "NLP",
+    "spaCy",
+    "Machine Learning"
+   ],
+   "preferred_skills": [
+    "Pandas",
+    "PyTorch",
+    "Git"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Ironvale Manufacturing Tech (Manufacturing Technology, Kolkata, Remote) is hiring a Junior NLP Engineer. Required skills: Python, NLP, spaCy, Machine Learning. Preferred skills: Pandas, PyTorch, Git. Minimum experience: 1 years. Builds systems that read and understand text, such as classifiers and information extractors."
+  },
+  {
+   "id": "P112",
+   "company": "Polaris Commerce",
+   "industry": "E-commerce",
+   "role": "NLP Engineer",
+   "title": "NLP Engineer",
+   "level": "Mid-level",
+   "city": "Jaipur",
+   "mode": "On-site",
+   "min_years": 2,
+   "required_skills": [
+    "Python",
+    "NLP",
+    "spaCy",
+    "Machine Learning",
+    "Git"
+   ],
+   "preferred_skills": [
+    "Pandas",
+    "PyTorch"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Polaris Commerce (E-commerce, Jaipur, On-site) is hiring a NLP Engineer. Required skills: Python, NLP, spaCy, Machine Learning, Git. Preferred skills: Pandas, PyTorch. Minimum experience: 2 years. Builds systems that read and understand text, such as classifiers and information extractors."
+  },
+  {
+   "id": "P113",
+   "company": "Zephyr Quant Labs",
+   "industry": "Quantitative Research",
+   "role": "NLP Engineer",
+   "title": "NLP Engineer",
+   "level": "Mid-level",
+   "city": "Mumbai",
+   "mode": "Remote",
+   "min_years": 3,
+   "required_skills": [
+    "Python",
+    "NLP",
+    "spaCy",
+    "Machine Learning",
+    "Linux"
+   ],
+   "preferred_skills": [
+    "PyTorch",
+    "Transformers",
+    "Pandas"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Zephyr Quant Labs (Quantitative Research, Mumbai, Remote) is hiring a NLP Engineer. Required skills: Python, NLP, spaCy, Machine Learning, Linux. Preferred skills: PyTorch, Transformers, Pandas. Minimum experience: 3 years. Builds systems that read and understand text, such as classifiers and information extractors."
+  },
+  {
+   "id": "P114",
+   "company": "Tessera Works",
+   "industry": "Software Products",
+   "role": "Computer Vision Engineer",
+   "title": "Fresher Computer Vision Engineer",
+   "level": "Fresher",
+   "city": "Noida",
+   "mode": "On-site",
+   "min_years": 0,
+   "required_skills": [
+    "Python",
+    "Computer Vision",
+    "Deep Learning",
+    "PyTorch"
+   ],
+   "preferred_skills": [
+    "TensorFlow",
+    "C++"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Tessera Works (Software Products, Noida, On-site) is hiring a Fresher Computer Vision Engineer. Required skills: Python, Computer Vision, Deep Learning, PyTorch. Preferred skills: TensorFlow, C++. Minimum experience: 0 years. Builds systems that understand images and video."
+  },
+  {
+   "id": "P115",
+   "company": "Cinder & Oak Software",
+   "industry": "Software Services",
+   "role": "Computer Vision Engineer",
+   "title": "Junior Computer Vision Engineer",
+   "level": "Junior",
+   "city": "Kolkata",
+   "mode": "Remote",
+   "min_years": 1,
+   "required_skills": [
+    "Python",
+    "Computer Vision",
+    "Deep Learning",
+    "PyTorch"
+   ],
+   "preferred_skills": [
+    "C++",
+    "TensorFlow",
+    "Docker",
+    "Linux"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Cinder & Oak Software (Software Services, Kolkata, Remote) is hiring a Junior Computer Vision Engineer. Required skills: Python, Computer Vision, Deep Learning, PyTorch. Preferred skills: C++, TensorFlow, Docker, Linux. Minimum experience: 1 years. Builds systems that understand images and video."
+  },
+  {
+   "id": "P116",
+   "company": "Fennel Foods Digital",
+   "industry": "Food Technology",
+   "role": "Computer Vision Engineer",
+   "title": "Computer Vision Engineer",
+   "level": "Mid-level",
+   "city": "Ahmedabad",
+   "mode": "On-site",
+   "min_years": 2,
+   "required_skills": [
+    "Python",
+    "Computer Vision",
+    "Deep Learning",
+    "PyTorch",
+    "Linux"
+   ],
+   "preferred_skills": [
+    "Docker",
+    "C++",
+    "NumPy"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Fennel Foods Digital (Food Technology, Ahmedabad, On-site) is hiring a Computer Vision Engineer. Required skills: Python, Computer Vision, Deep Learning, PyTorch, Linux. Preferred skills: Docker, C++, NumPy. Minimum experience: 2 years. Builds systems that understand images and video."
+  },
+  {
+   "id": "P117",
+   "company": "Lantern Security Services",
+   "industry": "IT Services",
+   "role": "Computer Vision Engineer",
+   "title": "Computer Vision Engineer",
+   "level": "Mid-level",
+   "city": "Jaipur",
+   "mode": "Remote",
+   "min_years": 3,
+   "required_skills": [
+    "Python",
+    "Computer Vision",
+    "Deep Learning",
+    "PyTorch",
+    "Git"
+   ],
+   "preferred_skills": [
+    "TensorFlow",
+    "Linux",
+    "Docker",
+    "C++"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Lantern Security Services (IT Services, Jaipur, Remote) is hiring a Computer Vision Engineer. Required skills: Python, Computer Vision, Deep Learning, PyTorch, Git. Preferred skills: TensorFlow, Linux, Docker, C++. Minimum experience: 3 years. Builds systems that understand images and video."
+  },
+  {
+   "id": "P118",
+   "company": "Paperkite Media",
+   "industry": "Media",
+   "role": "AI Engineer (Transformers)",
+   "title": "Fresher AI Engineer (Transformers)",
+   "level": "Fresher",
+   "city": "Dehradun",
+   "mode": "Hybrid",
+   "min_years": 0,
+   "required_skills": [
+    "Python",
+    "Transformers",
+    "Hugging Face",
+    "PyTorch",
+    "NLP"
+   ],
+   "preferred_skills": [
+    "REST API",
+    "Docker",
+    "FastAPI",
+    "AWS"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Paperkite Media (Media, Dehradun, Hybrid) is hiring a Fresher AI Engineer (Transformers). Required skills: Python, Transformers, Hugging Face, PyTorch, NLP. Preferred skills: REST API, Docker, FastAPI, AWS. Minimum experience: 0 years. Integrates pre-trained transformer models into applications and services."
+  },
+  {
+   "id": "P119",
+   "company": "Marrow Bio Informatics",
+   "industry": "Bio Informatics",
+   "role": "AI Engineer (Transformers)",
+   "title": "Junior AI Engineer (Transformers)",
+   "level": "Junior",
+   "city": "Hyderabad",
+   "mode": "Remote",
+   "min_years": 1,
+   "required_skills": [
+    "Transformers",
+    "Hugging Face",
+    "PyTorch",
+    "NLP"
+   ],
+   "preferred_skills": [
+    "Deep Learning",
+    "Docker",
+    "REST API",
+    "AWS"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Marrow Bio Informatics (Bio Informatics, Hyderabad, Remote) is hiring a Junior AI Engineer (Transformers). Required skills: Transformers, Hugging Face, PyTorch, NLP. Preferred skills: Deep Learning, Docker, REST API, AWS. Minimum experience: 1 years. Integrates pre-trained transformer models into applications and services."
+  },
+  {
+   "id": "P120",
+   "company": "Bramble Health Records",
+   "industry": "Health Technology",
+   "role": "AI Engineer (Transformers)",
+   "title": "AI Engineer (Transformers)",
+   "level": "Mid-level",
+   "city": "Noida",
+   "mode": "Remote",
+   "min_years": 2,
+   "required_skills": [
+    "Python",
+    "Transformers",
+    "Hugging Face",
+    "PyTorch",
+    "NLP",
+    "Linux"
+   ],
+   "preferred_skills": [
+    "Docker",
+    "REST API"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Bramble Health Records (Health Technology, Noida, Remote) is hiring a AI Engineer (Transformers). Required skills: Python, Transformers, Hugging Face, PyTorch, NLP, Linux. Preferred skills: Docker, REST API. Minimum experience: 2 years. Integrates pre-trained transformer models into applications and services."
+  },
+  {
+   "id": "P121",
+   "company": "Quillstone Labs",
+   "industry": "Software Products",
+   "role": "AI Engineer (Transformers)",
+   "title": "AI Engineer (Transformers)",
+   "level": "Mid-level",
+   "city": "Jaipur",
+   "mode": "On-site",
+   "min_years": 3,
+   "required_skills": [
+    "Python",
+    "Transformers",
+    "Hugging Face",
+    "PyTorch",
+    "NLP",
+    "Docker"
+   ],
+   "preferred_skills": [
+    "Deep Learning",
+    "REST API"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Quillstone Labs (Software Products, Jaipur, On-site) is hiring a AI Engineer (Transformers). Required skills: Python, Transformers, Hugging Face, PyTorch, NLP, Docker. Preferred skills: Deep Learning, REST API. Minimum experience: 3 years. Integrates pre-trained transformer models into applications and services."
+  },
+  {
+   "id": "P122",
+   "company": "Quantico Bridge Systems",
+   "industry": "Enterprise Software",
+   "role": "MLOps Engineer",
+   "title": "Fresher MLOps Engineer",
+   "level": "Fresher",
+   "city": "Mumbai",
+   "mode": "On-site",
+   "min_years": 0,
+   "required_skills": [
+    "Python",
+    "Docker",
+    "Kubernetes",
+    "Machine Learning"
+   ],
+   "preferred_skills": [
+    "Azure",
+    "Kafka",
+    "scikit-learn",
+    "Linux"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Quantico Bridge Systems (Enterprise Software, Mumbai, On-site) is hiring a Fresher MLOps Engineer. Required skills: Python, Docker, Kubernetes, Machine Learning. Preferred skills: Azure, Kafka, scikit-learn, Linux. Minimum experience: 0 years. Automates the deployment, monitoring and retraining of machine learning models."
+  },
+  {
+   "id": "P123",
+   "company": "Wavecrest Mobility",
+   "industry": "Mobility Technology",
+   "role": "MLOps Engineer",
+   "title": "Junior MLOps Engineer",
+   "level": "Junior",
+   "city": "Kolkata",
+   "mode": "On-site",
+   "min_years": 1,
+   "required_skills": [
+    "Python",
+    "Docker",
+    "Kubernetes",
+    "Git"
+   ],
+   "preferred_skills": [
+    "scikit-learn",
+    "Kafka",
+    "Azure",
+    "Linux"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Wavecrest Mobility (Mobility Technology, Kolkata, On-site) is hiring a Junior MLOps Engineer. Required skills: Python, Docker, Kubernetes, Git. Preferred skills: scikit-learn, Kafka, Azure, Linux. Minimum experience: 1 years. Automates the deployment, monitoring and retraining of machine learning models."
+  },
+  {
+   "id": "P124",
+   "company": "Pinecrest Software",
+   "industry": "Software Services",
+   "role": "MLOps Engineer",
+   "title": "MLOps Engineer",
+   "level": "Mid-level",
+   "city": "Bengaluru",
+   "mode": "On-site",
+   "min_years": 2,
+   "required_skills": [
+    "Python",
+    "Docker",
+    "Machine Learning",
+    "Git",
+    "AWS"
+   ],
+   "preferred_skills": [
+    "Linux"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Pinecrest Software (Software Services, Bengaluru, On-site) is hiring a MLOps Engineer. Required skills: Python, Docker, Machine Learning, Git, AWS. Preferred skills: Linux. Minimum experience: 2 years. Automates the deployment, monitoring and retraining of machine learning models."
+  },
+  {
+   "id": "P125",
+   "company": "Driftwood Games",
+   "industry": "Gaming",
+   "role": "MLOps Engineer",
+   "title": "MLOps Engineer",
+   "level": "Mid-level",
+   "city": "Jaipur",
+   "mode": "Hybrid",
+   "min_years": 3,
+   "required_skills": [
+    "Python",
+    "Docker",
+    "Kubernetes",
+    "Machine Learning",
+    "Git",
+    "AWS"
+   ],
+   "preferred_skills": [
+    "Linux",
+    "scikit-learn",
+    "Kafka"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Driftwood Games (Gaming, Jaipur, Hybrid) is hiring a MLOps Engineer. Required skills: Python, Docker, Kubernetes, Machine Learning, Git, AWS. Preferred skills: Linux, scikit-learn, Kafka. Minimum experience: 3 years. Automates the deployment, monitoring and retraining of machine learning models."
+  },
+  {
+   "id": "P126",
+   "company": "Opaline Payments",
+   "industry": "Payments",
+   "role": "DevOps Engineer",
+   "title": "Fresher DevOps Engineer",
+   "level": "Fresher",
+   "city": "Dehradun",
+   "mode": "Hybrid",
+   "min_years": 0,
+   "required_skills": [
+    "Docker",
+    "Kubernetes",
+    "Linux",
+    "Git"
+   ],
+   "preferred_skills": [
+    "GCP",
+    "Agile"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Opaline Payments (Payments, Dehradun, Hybrid) is hiring a Fresher DevOps Engineer. Required skills: Docker, Kubernetes, Linux, Git. Preferred skills: GCP, Agile. Minimum experience: 0 years. Automates building, testing and deploying software on cloud infrastructure."
+  },
+  {
+   "id": "P127",
+   "company": "Cardinal Data Works",
+   "industry": "Data Services",
+   "role": "DevOps Engineer",
+   "title": "Junior DevOps Engineer",
+   "level": "Junior",
+   "city": "Pune",
+   "mode": "On-site",
+   "min_years": 1,
+   "required_skills": [
+    "Docker",
+    "Linux",
+    "Git",
+    "AWS"
+   ],
+   "preferred_skills": [
+    "Azure",
+    "Python"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Cardinal Data Works (Data Services, Pune, On-site) is hiring a Junior DevOps Engineer. Required skills: Docker, Linux, Git, AWS. Preferred skills: Azure, Python. Minimum experience: 1 years. Automates building, testing and deploying software on cloud infrastructure."
+  },
+  {
+   "id": "P128",
+   "company": "Cobaltway Digital",
+   "industry": "Digital Agency",
+   "role": "DevOps Engineer",
+   "title": "DevOps Engineer",
+   "level": "Mid-level",
+   "city": "Bengaluru",
+   "mode": "Remote",
+   "min_years": 2,
+   "required_skills": [
+    "Docker",
+    "Kubernetes",
+    "Linux",
+    "Git",
+    "AWS",
+    "GCP"
+   ],
+   "preferred_skills": [
+    "Python",
+    "Agile"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Cobaltway Digital (Digital Agency, Bengaluru, Remote) is hiring a DevOps Engineer. Required skills: Docker, Kubernetes, Linux, Git, AWS, GCP. Preferred skills: Python, Agile. Minimum experience: 2 years. Automates building, testing and deploying software on cloud infrastructure."
+  },
+  {
+   "id": "P129",
+   "company": "Sagebrook AgriTech",
+   "industry": "Agriculture Technology",
+   "role": "DevOps Engineer",
+   "title": "DevOps Engineer",
+   "level": "Mid-level",
+   "city": "Mumbai",
+   "mode": "Remote",
+   "min_years": 3,
+   "required_skills": [
+    "Docker",
+    "Linux",
+    "Git",
+    "AWS",
+    "Kubernetes"
+   ],
+   "preferred_skills": [
+    "GCP",
+    "Azure"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Sagebrook AgriTech (Agriculture Technology, Mumbai, Remote) is hiring a DevOps Engineer. Required skills: Docker, Linux, Git, AWS, Kubernetes. Preferred skills: GCP, Azure. Minimum experience: 3 years. Automates building, testing and deploying software on cloud infrastructure."
+  },
+  {
+   "id": "P130",
+   "company": "Thistle Robotics",
+   "industry": "Robotics",
+   "role": "DevOps Engineer",
+   "title": "Fresher DevOps Engineer",
+   "level": "Fresher",
+   "city": "Pune",
+   "mode": "Hybrid",
+   "min_years": 0,
+   "required_skills": [
+    "Docker",
+    "Kubernetes",
+    "Linux",
+    "AWS"
+   ],
+   "preferred_skills": [
+    "Azure",
+    "Python"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Thistle Robotics (Robotics, Pune, Hybrid) is hiring a Fresher DevOps Engineer. Required skills: Docker, Kubernetes, Linux, AWS. Preferred skills: Azure, Python. Minimum experience: 0 years. Automates building, testing and deploying software on cloud infrastructure."
+  },
+  {
+   "id": "P131",
+   "company": "Skyforge Aerospace Software",
+   "industry": "Aerospace Software",
+   "role": "AWS Cloud Engineer",
+   "title": "Fresher AWS Cloud Engineer",
+   "level": "Fresher",
+   "city": "Bengaluru",
+   "mode": "Hybrid",
+   "min_years": 0,
+   "required_skills": [
+    "AWS",
+    "Linux",
+    "Python",
+    "Docker"
+   ],
+   "preferred_skills": [
+    "Kubernetes",
+    "Redis",
+    "Git",
+    "SQL"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Skyforge Aerospace Software (Aerospace Software, Bengaluru, Hybrid) is hiring a Fresher AWS Cloud Engineer. Required skills: AWS, Linux, Python, Docker. Preferred skills: Kubernetes, Redis, Git, SQL. Minimum experience: 0 years. Designs and runs applications on Amazon Web Services."
+  },
+  {
+   "id": "P132",
+   "company": "Bluepeak Cloud",
+   "industry": "Cloud Services",
+   "role": "AWS Cloud Engineer",
+   "title": "Junior AWS Cloud Engineer",
+   "level": "Junior",
+   "city": "Mumbai",
+   "mode": "On-site",
+   "min_years": 1,
+   "required_skills": [
+    "AWS",
+    "Linux",
+    "Python",
+    "Docker"
+   ],
+   "preferred_skills": [
+    "Redis",
+    "Git",
+    "SQL"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Bluepeak Cloud (Cloud Services, Mumbai, On-site) is hiring a Junior AWS Cloud Engineer. Required skills: AWS, Linux, Python, Docker. Preferred skills: Redis, Git, SQL. Minimum experience: 1 years. Designs and runs applications on Amazon Web Services."
+  },
+  {
+   "id": "P133",
+   "company": "Ironvale Manufacturing Tech",
+   "industry": "Manufacturing Technology",
+   "role": "AWS Cloud Engineer",
+   "title": "AWS Cloud Engineer",
+   "level": "Mid-level",
+   "city": "Jaipur",
+   "mode": "Remote",
+   "min_years": 2,
+   "required_skills": [
+    "AWS",
+    "Linux",
+    "Python",
+    "Docker",
+    "Azure"
+   ],
+   "preferred_skills": [
+    "Kubernetes",
+    "Redis"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Ironvale Manufacturing Tech (Manufacturing Technology, Jaipur, Remote) is hiring a AWS Cloud Engineer. Required skills: AWS, Linux, Python, Docker, Azure. Preferred skills: Kubernetes, Redis. Minimum experience: 2 years. Designs and runs applications on Amazon Web Services."
+  },
+  {
+   "id": "P134",
+   "company": "Marrow Bio Informatics",
+   "industry": "Bio Informatics",
+   "role": "AWS Cloud Engineer",
+   "title": "AWS Cloud Engineer",
+   "level": "Mid-level",
+   "city": "Jaipur",
+   "mode": "Hybrid",
+   "min_years": 3,
+   "required_skills": [
+    "AWS",
+    "Linux",
+    "Python",
+    "Docker",
+    "Azure"
+   ],
+   "preferred_skills": [
+    "Git",
+    "SQL"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Marrow Bio Informatics (Bio Informatics, Jaipur, Hybrid) is hiring a AWS Cloud Engineer. Required skills: AWS, Linux, Python, Docker, Azure. Preferred skills: Git, SQL. Minimum experience: 3 years. Designs and runs applications on Amazon Web Services."
+  },
+  {
+   "id": "P135",
+   "company": "Veridian Analytics",
+   "industry": "Analytics",
+   "role": "Azure Cloud Engineer",
+   "title": "Fresher Azure Cloud Engineer",
+   "level": "Fresher",
+   "city": "Delhi",
+   "mode": "Hybrid",
+   "min_years": 0,
+   "required_skills": [
+    "Azure",
+    "Linux",
+    "Docker",
+    "Git"
+   ],
+   "preferred_skills": [
+    "C#",
+    "Kubernetes",
+    "Python",
+    "SQL"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Veridian Analytics (Analytics, Delhi, Hybrid) is hiring a Fresher Azure Cloud Engineer. Required skills: Azure, Linux, Docker, Git. Preferred skills: C#, Kubernetes, Python, SQL. Minimum experience: 0 years. Designs and runs applications on Microsoft Azure."
+  },
+  {
+   "id": "P136",
+   "company": "Mosaic Learning",
+   "industry": "Education Technology",
+   "role": "Azure Cloud Engineer",
+   "title": "Junior Azure Cloud Engineer",
+   "level": "Junior",
+   "city": "Bengaluru",
+   "mode": "On-site",
+   "min_years": 1,
+   "required_skills": [
+    "Azure",
+    "Linux",
+    "Docker",
+    "Git"
+   ],
+   "preferred_skills": [
+    "Kubernetes",
+    "Python"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Mosaic Learning (Education Technology, Bengaluru, On-site) is hiring a Junior Azure Cloud Engineer. Required skills: Azure, Linux, Docker, Git. Preferred skills: Kubernetes, Python. Minimum experience: 1 years. Designs and runs applications on Microsoft Azure."
+  },
+  {
+   "id": "P137",
+   "company": "Cinder & Oak Software",
+   "industry": "Software Services",
+   "role": "Azure Cloud Engineer",
+   "title": "Azure Cloud Engineer",
+   "level": "Mid-level",
+   "city": "Dehradun",
+   "mode": "On-site",
+   "min_years": 2,
+   "required_skills": [
+    "Azure",
+    "Linux",
+    "Docker",
+    "Git",
+    "Python"
+   ],
+   "preferred_skills": [
+    "C#",
+    "Kubernetes"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Cinder & Oak Software (Software Services, Dehradun, On-site) is hiring a Azure Cloud Engineer. Required skills: Azure, Linux, Docker, Git, Python. Preferred skills: C#, Kubernetes. Minimum experience: 2 years. Designs and runs applications on Microsoft Azure."
+  },
+  {
+   "id": "P138",
+   "company": "Copperline Networks",
+   "industry": "Networking",
+   "role": "Azure Cloud Engineer",
+   "title": "Azure Cloud Engineer",
+   "level": "Mid-level",
+   "city": "Gurugram",
+   "mode": "On-site",
+   "min_years": 3,
+   "required_skills": [
+    "Azure",
+    "Linux",
+    "Docker",
+    "Git",
+    "Kubernetes"
+   ],
+   "preferred_skills": [
+    "SQL",
+    "Python"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Copperline Networks (Networking, Gurugram, On-site) is hiring a Azure Cloud Engineer. Required skills: Azure, Linux, Docker, Git, Kubernetes. Preferred skills: SQL, Python. Minimum experience: 3 years. Designs and runs applications on Microsoft Azure."
+  },
+  {
+   "id": "P139",
+   "company": "Nimbus Harbor",
+   "industry": "Cloud Services",
+   "role": "GCP Cloud Engineer",
+   "title": "Fresher GCP Cloud Engineer",
+   "level": "Fresher",
+   "city": "Hyderabad",
+   "mode": "Remote",
+   "min_years": 0,
+   "required_skills": [
+    "GCP",
+    "Linux",
+    "Docker",
+    "Python"
+   ],
+   "preferred_skills": [
+    "SQL",
+    "Kafka"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Nimbus Harbor (Cloud Services, Hyderabad, Remote) is hiring a Fresher GCP Cloud Engineer. Required skills: GCP, Linux, Docker, Python. Preferred skills: SQL, Kafka. Minimum experience: 0 years. Designs and runs applications on Google Cloud Platform."
+  },
+  {
+   "id": "P140",
+   "company": "Paperkite Media",
+   "industry": "Media",
+   "role": "GCP Cloud Engineer",
+   "title": "Junior GCP Cloud Engineer",
+   "level": "Junior",
+   "city": "Pune",
+   "mode": "On-site",
+   "min_years": 1,
+   "required_skills": [
+    "GCP",
+    "Linux",
+    "Docker",
+    "Python"
+   ],
+   "preferred_skills": [
+    "Kafka",
+    "Kubernetes",
+    "Git",
+    "SQL"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Paperkite Media (Media, Pune, On-site) is hiring a Junior GCP Cloud Engineer. Required skills: GCP, Linux, Docker, Python. Preferred skills: Kafka, Kubernetes, Git, SQL. Minimum experience: 1 years. Designs and runs applications on Google Cloud Platform."
+  },
+  {
+   "id": "P141",
+   "company": "Stellarfold AI",
+   "industry": "Artificial Intelligence",
+   "role": "GCP Cloud Engineer",
+   "title": "GCP Cloud Engineer",
+   "level": "Mid-level",
+   "city": "Delhi",
+   "mode": "Hybrid",
+   "min_years": 2,
+   "required_skills": [
+    "GCP",
+    "Linux",
+    "Docker",
+    "Python",
+    "Azure"
+   ],
+   "preferred_skills": [
+    "Git",
+    "Kubernetes"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Stellarfold AI (Artificial Intelligence, Delhi, Hybrid) is hiring a GCP Cloud Engineer. Required skills: GCP, Linux, Docker, Python, Azure. Preferred skills: Git, Kubernetes. Minimum experience: 2 years. Designs and runs applications on Google Cloud Platform."
+  },
+  {
+   "id": "P142",
+   "company": "Skyforge Aerospace Software",
+   "industry": "Aerospace Software",
+   "role": "GCP Cloud Engineer",
+   "title": "GCP Cloud Engineer",
+   "level": "Mid-level",
+   "city": "Ahmedabad",
+   "mode": "Hybrid",
+   "min_years": 3,
+   "required_skills": [
+    "GCP",
+    "Linux",
+    "Docker",
+    "Python",
+    "Kubernetes"
+   ],
+   "preferred_skills": [
+    "Git",
+    "SQL",
+    "Kafka"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Skyforge Aerospace Software (Aerospace Software, Ahmedabad, Hybrid) is hiring a GCP Cloud Engineer. Required skills: GCP, Linux, Docker, Python, Kubernetes. Preferred skills: Git, SQL, Kafka. Minimum experience: 3 years. Designs and runs applications on Google Cloud Platform."
+  },
+  {
+   "id": "P143",
+   "company": "Driftwood Games",
+   "industry": "Gaming",
+   "role": "Site Reliability Engineer",
+   "title": "Fresher Site Reliability Engineer",
+   "level": "Fresher",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "min_years": 0,
+   "required_skills": [
+    "Linux",
+    "Kubernetes",
+    "Docker",
+    "Python",
+    "Git"
+   ],
+   "preferred_skills": [
+    "AWS",
+    "Redis"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Driftwood Games (Gaming, Hyderabad, On-site) is hiring a Fresher Site Reliability Engineer. Required skills: Linux, Kubernetes, Docker, Python, Git. Preferred skills: AWS, Redis. Minimum experience: 0 years. Keeps production systems reliable through automation and monitoring."
+  },
+  {
+   "id": "P144",
+   "company": "Quantico Bridge Systems",
+   "industry": "Enterprise Software",
+   "role": "Site Reliability Engineer",
+   "title": "Junior Site Reliability Engineer",
+   "level": "Junior",
+   "city": "Mumbai",
+   "mode": "On-site",
+   "min_years": 1,
+   "required_skills": [
+    "Linux",
+    "Kubernetes",
+    "Docker",
+    "Python",
+    "Git"
+   ],
+   "preferred_skills": [
+    "Redis",
+    "Agile"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Quantico Bridge Systems (Enterprise Software, Mumbai, On-site) is hiring a Junior Site Reliability Engineer. Required skills: Linux, Kubernetes, Docker, Python, Git. Preferred skills: Redis, Agile. Minimum experience: 1 years. Keeps production systems reliable through automation and monitoring."
+  },
+  {
+   "id": "P145",
+   "company": "Wavecrest Mobility",
+   "industry": "Mobility Technology",
+   "role": "Site Reliability Engineer",
+   "title": "Site Reliability Engineer",
+   "level": "Mid-level",
+   "city": "Kolkata",
+   "mode": "On-site",
+   "min_years": 2,
+   "required_skills": [
+    "Linux",
+    "Kubernetes",
+    "Docker",
+    "Python",
+    "Azure"
+   ],
+   "preferred_skills": [
+    "Redis",
+    "Agile",
+    "Kafka"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Wavecrest Mobility (Mobility Technology, Kolkata, On-site) is hiring a Site Reliability Engineer. Required skills: Linux, Kubernetes, Docker, Python, Azure. Preferred skills: Redis, Agile, Kafka. Minimum experience: 2 years. Keeps production systems reliable through automation and monitoring."
+  },
+  {
+   "id": "P146",
+   "company": "Pinecrest Software",
+   "industry": "Software Services",
+   "role": "Site Reliability Engineer",
+   "title": "Site Reliability Engineer",
+   "level": "Mid-level",
+   "city": "Ahmedabad",
+   "mode": "Remote",
+   "min_years": 3,
+   "required_skills": [
+    "Kubernetes",
+    "Docker",
+    "Python",
+    "Git",
+    "Azure"
+   ],
+   "preferred_skills": [
+    "Agile",
+    "Redis",
+    "Kafka",
+    "AWS"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Pinecrest Software (Software Services, Ahmedabad, Remote) is hiring a Site Reliability Engineer. Required skills: Kubernetes, Docker, Python, Git, Azure. Preferred skills: Agile, Redis, Kafka, AWS. Minimum experience: 3 years. Keeps production systems reliable through automation and monitoring."
+  },
+  {
+   "id": "P147",
+   "company": "Cinder & Oak Software",
+   "industry": "Software Services",
+   "role": "Linux System Administrator",
+   "title": "Fresher Linux System Administrator",
+   "level": "Fresher",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "min_years": 0,
+   "required_skills": [
+    "Linux",
+    "Python",
+    "Git"
+   ],
+   "preferred_skills": [
+    "AWS",
+    "Redis",
+    "Docker"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Cinder & Oak Software (Software Services, Hyderabad, On-site) is hiring a Fresher Linux System Administrator. Required skills: Linux, Python, Git. Preferred skills: AWS, Redis, Docker. Minimum experience: 0 years. Maintains and secures Linux servers and automates routine tasks."
+  },
+  {
+   "id": "P148",
+   "company": "Brightmoor Public Systems",
+   "industry": "Public Sector Technology",
+   "role": "Linux System Administrator",
+   "title": "Junior Linux System Administrator",
+   "level": "Junior",
+   "city": "Noida",
+   "mode": "On-site",
+   "min_years": 1,
+   "required_skills": [
+    "Linux",
+    "Python",
+    "Git"
+   ],
+   "preferred_skills": [
+    "AWS",
+    "Redis"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Brightmoor Public Systems (Public Sector Technology, Noida, On-site) is hiring a Junior Linux System Administrator. Required skills: Linux, Python, Git. Preferred skills: AWS, Redis. Minimum experience: 1 years. Maintains and secures Linux servers and automates routine tasks."
+  },
+  {
+   "id": "P149",
+   "company": "Lantern Security Services",
+   "industry": "IT Services",
+   "role": "Linux System Administrator",
+   "title": "Linux System Administrator",
+   "level": "Mid-level",
+   "city": "Ahmedabad",
+   "mode": "On-site",
+   "min_years": 2,
+   "required_skills": [
+    "Linux",
+    "Python",
+    "Git",
+    "Azure"
+   ],
+   "preferred_skills": [
+    "SQL",
+    "Redis",
+    "AWS"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Lantern Security Services (IT Services, Ahmedabad, On-site) is hiring a Linux System Administrator. Required skills: Linux, Python, Git, Azure. Preferred skills: SQL, Redis, AWS. Minimum experience: 2 years. Maintains and secures Linux servers and automates routine tasks."
+  },
+  {
+   "id": "P150",
+   "company": "Tessera Works",
+   "industry": "Software Products",
+   "role": "Linux System Administrator",
+   "title": "Linux System Administrator",
+   "level": "Mid-level",
+   "city": "Kolkata",
+   "mode": "Remote",
+   "min_years": 3,
+   "required_skills": [
+    "Linux",
+    "Python",
+    "Git",
+    "Kubernetes"
+   ],
+   "preferred_skills": [
+    "Redis",
+    "Docker",
+    "SQL"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Tessera Works (Software Products, Kolkata, Remote) is hiring a Linux System Administrator. Required skills: Linux, Python, Git, Kubernetes. Preferred skills: Redis, Docker, SQL. Minimum experience: 3 years. Maintains and secures Linux servers and automates routine tasks."
+  },
+  {
+   "id": "P151",
+   "company": "Stellarfold AI",
+   "industry": "Artificial Intelligence",
+   "role": "QA Automation Engineer",
+   "title": "Fresher QA Automation Engineer",
+   "level": "Fresher",
+   "city": "Mumbai",
+   "mode": "Hybrid",
+   "min_years": 0,
+   "required_skills": [
+    "Selenium",
+    "Python",
+    "Git",
+    "Agile"
+   ],
+   "preferred_skills": [
+    "Java",
+    "SQL",
+    "Docker",
+    "REST API"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Stellarfold AI (Artificial Intelligence, Mumbai, Hybrid) is hiring a Fresher QA Automation Engineer. Required skills: Selenium, Python, Git, Agile. Preferred skills: Java, SQL, Docker, REST API. Minimum experience: 0 years. Writes automated tests that check web applications before release."
+  },
+  {
+   "id": "P152",
+   "company": "Bramble Health Records",
+   "industry": "Health Technology",
+   "role": "QA Automation Engineer",
+   "title": "Junior QA Automation Engineer",
+   "level": "Junior",
+   "city": "Jaipur",
+   "mode": "On-site",
+   "min_years": 1,
+   "required_skills": [
+    "Selenium",
+    "Python",
+    "Git",
+    "Agile"
+   ],
+   "preferred_skills": [
+    "REST API",
+    "SQL"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Bramble Health Records (Health Technology, Jaipur, On-site) is hiring a Junior QA Automation Engineer. Required skills: Selenium, Python, Git, Agile. Preferred skills: REST API, SQL. Minimum experience: 1 years. Writes automated tests that check web applications before release."
+  },
+  {
+   "id": "P153",
+   "company": "Hexaloom Systems",
+   "industry": "Enterprise Software",
+   "role": "QA Automation Engineer",
+   "title": "QA Automation Engineer",
+   "level": "Mid-level",
+   "city": "Jaipur",
+   "mode": "On-site",
+   "min_years": 2,
+   "required_skills": [
+    "Selenium",
+    "Python",
+    "Git",
+    "Agile",
+    "REST API"
+   ],
+   "preferred_skills": [
+    "Docker",
+    "Jira",
+    "Java"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Hexaloom Systems (Enterprise Software, Jaipur, On-site) is hiring a QA Automation Engineer. Required skills: Selenium, Python, Git, Agile, REST API. Preferred skills: Docker, Jira, Java. Minimum experience: 2 years. Writes automated tests that check web applications before release."
+  },
+  {
+   "id": "P154",
+   "company": "Ironvale Manufacturing Tech",
+   "industry": "Manufacturing Technology",
+   "role": "QA Automation Engineer",
+   "title": "QA Automation Engineer",
+   "level": "Mid-level",
+   "city": "Mumbai",
+   "mode": "On-site",
+   "min_years": 3,
+   "required_skills": [
+    "Selenium",
+    "Python",
+    "Git",
+    "Agile",
+    "REST API"
+   ],
+   "preferred_skills": [
+    "Jira"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Ironvale Manufacturing Tech (Manufacturing Technology, Mumbai, On-site) is hiring a QA Automation Engineer. Required skills: Selenium, Python, Git, Agile, REST API. Preferred skills: Jira. Minimum experience: 3 years. Writes automated tests that check web applications before release."
+  },
+  {
+   "id": "P155",
+   "company": "Copperline Networks",
+   "industry": "Networking",
+   "role": "Software Test Engineer",
+   "title": "Fresher Software Test Engineer",
+   "level": "Fresher",
+   "city": "Bengaluru",
+   "mode": "On-site",
+   "min_years": 0,
+   "required_skills": [
+    "Selenium",
+    "Jira",
+    "Agile",
+    "SQL"
+   ],
+   "preferred_skills": [
+    "REST API",
+    "Scrum",
+    "Java"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Copperline Networks (Networking, Bengaluru, On-site) is hiring a Fresher Software Test Engineer. Required skills: Selenium, Jira, Agile, SQL. Preferred skills: REST API, Scrum, Java. Minimum experience: 0 years. Plans and runs tests, records defects and verifies fixes."
+  },
+  {
+   "id": "P156",
+   "company": "Pinecrest Software",
+   "industry": "Software Services",
+   "role": "Software Test Engineer",
+   "title": "Junior Software Test Engineer",
+   "level": "Junior",
+   "city": "Jaipur",
+   "mode": "On-site",
+   "min_years": 1,
+   "required_skills": [
+    "Selenium",
+    "Jira",
+    "Agile",
+    "SQL"
+   ],
+   "preferred_skills": [
+    "Scrum",
+    "REST API",
+    "Java",
+    "Python"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Pinecrest Software (Software Services, Jaipur, On-site) is hiring a Junior Software Test Engineer. Required skills: Selenium, Jira, Agile, SQL. Preferred skills: Scrum, REST API, Java, Python. Minimum experience: 1 years. Plans and runs tests, records defects and verifies fixes."
+  },
+  {
+   "id": "P157",
+   "company": "Driftwood Games",
+   "industry": "Gaming",
+   "role": "Software Test Engineer",
+   "title": "Software Test Engineer",
+   "level": "Mid-level",
+   "city": "Mumbai",
+   "mode": "Hybrid",
+   "min_years": 2,
+   "required_skills": [
+    "Selenium",
+    "Jira",
+    "Agile",
+    "SQL",
+    "Java"
+   ],
+   "preferred_skills": [
+    "Scrum"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Driftwood Games (Gaming, Mumbai, Hybrid) is hiring a Software Test Engineer. Required skills: Selenium, Jira, Agile, SQL, Java. Preferred skills: Scrum. Minimum experience: 2 years. Plans and runs tests, records defects and verifies fixes."
+  },
+  {
+   "id": "P158",
+   "company": "Polaris Commerce",
+   "industry": "E-commerce",
+   "role": "Software Test Engineer",
+   "title": "Software Test Engineer",
+   "level": "Mid-level",
+   "city": "Chennai",
+   "mode": "Hybrid",
+   "min_years": 3,
+   "required_skills": [
+    "Selenium",
+    "Jira",
+    "Agile",
+    "SQL",
+    "Java"
+   ],
+   "preferred_skills": [
+    "Scrum",
+    "Python"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Polaris Commerce (E-commerce, Chennai, Hybrid) is hiring a Software Test Engineer. Required skills: Selenium, Jira, Agile, SQL, Java. Preferred skills: Scrum, Python. Minimum experience: 3 years. Plans and runs tests, records defects and verifies fixes."
+  },
+  {
+   "id": "P159",
+   "company": "Cardinal Data Works",
+   "industry": "Data Services",
+   "role": "Scrum Master",
+   "title": "Fresher Scrum Master",
+   "level": "Fresher",
+   "city": "Hyderabad",
+   "mode": "Hybrid",
+   "min_years": 0,
+   "required_skills": [
+    "Scrum",
+    "Agile",
+    "Jira"
+   ],
+   "preferred_skills": [
+    "Data Analysis",
+    "Excel"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Cardinal Data Works (Data Services, Hyderabad, Hybrid) is hiring a Fresher Scrum Master. Required skills: Scrum, Agile, Jira. Preferred skills: Data Analysis, Excel. Minimum experience: 0 years. Coaches a team in Scrum, removes blockers and tracks delivery."
+  },
+  {
+   "id": "P160",
+   "company": "Nimbus Harbor",
+   "industry": "Cloud Services",
+   "role": "Scrum Master",
+   "title": "Junior Scrum Master",
+   "level": "Junior",
+   "city": "Remote (India)",
+   "mode": "Remote",
+   "min_years": 1,
+   "required_skills": [
+    "Scrum",
+    "Agile",
+    "Jira"
+   ],
+   "preferred_skills": [
+    "Data Analysis",
+    "SQL"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Nimbus Harbor (Cloud Services, Remote (India), Remote) is hiring a Junior Scrum Master. Required skills: Scrum, Agile, Jira. Preferred skills: Data Analysis, SQL. Minimum experience: 1 years. Coaches a team in Scrum, removes blockers and tracks delivery."
+  },
+  {
+   "id": "P161",
+   "company": "Tidewater Travel Tech",
+   "industry": "Travel Technology",
+   "role": "Scrum Master",
+   "title": "Scrum Master",
+   "level": "Mid-level",
+   "city": "Hyderabad",
+   "mode": "Remote",
+   "min_years": 2,
+   "required_skills": [
+    "Scrum",
+    "Agile",
+    "Jira",
+    "REST API"
+   ],
+   "preferred_skills": [
+    "Excel",
+    "Data Analysis"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Tidewater Travel Tech (Travel Technology, Hyderabad, Remote) is hiring a Scrum Master. Required skills: Scrum, Agile, Jira, REST API. Preferred skills: Excel, Data Analysis. Minimum experience: 2 years. Coaches a team in Scrum, removes blockers and tracks delivery."
+  },
+  {
+   "id": "P162",
+   "company": "Redwillow Logistics",
+   "industry": "Logistics",
+   "role": "Scrum Master",
+   "title": "Scrum Master",
+   "level": "Mid-level",
+   "city": "Kolkata",
+   "mode": "Hybrid",
+   "min_years": 3,
+   "required_skills": [
+    "Scrum",
+    "Agile",
+    "Jira",
+    "Python"
+   ],
+   "preferred_skills": [
+    "SQL",
+    "Data Analysis",
+    "Excel"
+   ],
+   "degree_levels": [
+    "bachelor"
+   ],
+   "fields": [
+    "computer science"
+   ],
+   "jd_text": "Redwillow Logistics (Logistics, Kolkata, Hybrid) is hiring a Scrum Master. Required skills: Scrum, Agile, Jira, Python. Preferred skills: SQL, Data Analysis, Excel. Minimum experience: 3 years. Coaches a team in Scrum, removes blockers and tracks delivery."
+  }
+ ]
+}

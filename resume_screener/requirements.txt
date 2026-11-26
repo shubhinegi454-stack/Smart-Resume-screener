@@ -1,0 +1,7 @@
+spacy          # NLP framework; EntityRuler does dictionary-based skill extraction
+pdfplumber     # PDF text extraction with word positions (needed for multi-column handling)
+python-docx    # reads paragraphs and tables from .docx files
+numpy          # vector math for embeddings
+# sentence-transformers   # OPTIONAL but recommended: real semantic embeddings (pulls in PyTorch, ~2GB).
+#                         # Without it, scoring falls back to a simple word-overlap similarity.
+flask          # web app (upload form + results page)

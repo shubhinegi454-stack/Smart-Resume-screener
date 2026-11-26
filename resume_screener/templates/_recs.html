@@ -1,0 +1,66 @@
+<section class="recs">
+  <div class="block">
+    <h2>Best-fit roles for this resume</h2>
+    <p class="hint">Fit compares the skills, experience and degree in this resume with what each of {{ recs.n_roles }} role profiles usually asks for. The meaning-based similarity is not used here.</p>
+    <div class="roles3">
+    {% for r in recs.roles %}
+      <article class="rcard">
+        <div class="top">
+          <svg class="mini" viewBox="0 0 64 64" role="img" aria-label="{{ r.percent }} percent fit">
+            <circle class="track" cx="32" cy="32" r="26" fill="none" stroke="#F0EDFF" stroke-width="7"/>
+            <circle class="prog" cx="32" cy="32" r="26" fill="none" stroke="#6D4AFF" stroke-width="7" stroke-linecap="round" transform="rotate(-90 32 32)" stroke-dasharray="163.36 163.36" stroke-dashoffset="{{ (163.36 * (1 - r.percent / 100)) | round(2) }}"/>
+            <text x="32" y="38" text-anchor="middle" fill="currentColor" font-size="17" font-weight="700">{{ r.percent }}%</text>
+          </svg>
+          <div><h3>{{ loop.index }}. {{ r.name }}</h3><span class="chip plain">{{ r.family }}</span></div>
+        </div>
+        <p class="mute">{{ r.description }}</p>
+        <div class="lbl">Already on your resume</div>
+        <div>{% for s in r.matched_required + r.matched_preferred %}<span class="chip good">{{ s }}</span>{% else %}<span class="hint">Nothing yet.</span>{% endfor %}</div>
+        <div class="lbl">Required skills to learn</div>
+        <div>{% for s in r.missing_required %}<span class="chip miss">{{ s }}</span>{% else %}<span class="hint">None. Every required skill is covered.</span>{% endfor %}</div>
+      </article>
+    {% else %}
+      <div class="notice" style="grid-column:1/-1"><svg class="i"><use href="#i-alert"/></svg><div><b>No role stood out.</b> A role needs at least 2 of its required skills to appear. List more of your skills, ideally in a Skills section, and try again.</div></div>
+    {% endfor %}
+    </div>
+  </div>
+
+  {% if recs.roles %}
+  <div class="block">
+    <div class="jobs-head"><h2>Sample openings for these roles</h2><span class="count-pill">{{ recs.postings|length }}</span></div>
+    <div class="sample"><svg class="i"><use href="#i-info"/></svg><span><b>Sample data.</b> These companies and openings are fictional and were generated for demonstration. They are not real job listings.</span></div>
+    <div class="filters" data-filters>
+      <label class="hint" for="f-mode">Work mode</label>
+      <select id="f-mode"><option value="">All</option><option>Remote</option><option>Hybrid</option><option>On-site</option></select>
+      <label class="hint" for="f-level">Level</label>
+      <select id="f-level"><option value="">All</option><option>Fresher</option><option>Junior</option><option>Mid-level</option></select>
+      <input type="text" id="f-q" placeholder="Search company, city or role" aria-label="Search openings">
+      <button type="button" class="pill" id="f-saved" aria-pressed="false">Saved only</button>
+      <button type="button" class="pill" id="f-clear">Clear</button>
+      <span class="hint" id="f-count" aria-live="polite"></span>
+    </div>
+    <p class="hint" id="f-empty" hidden>No openings match these filters. Clear a filter to see more.</p>
+    <div class="jobs">
+    {% for p in recs.postings %}
+      <article class="job" data-id="{{ p.id }}" data-mode="{{ p.mode }}" data-level="{{ p.level }}" data-text="{{ (p.company ~ ' ' ~ p.city ~ ' ' ~ p.title ~ ' ' ~ p.industry)|lower }}" style="--tint: var(--t{{ loop.index0 % 5 }})">
+        <div class="job-top">
+          <div class="job-row"><span class="avatar av{{ loop.index0 % 6 }}" aria-hidden="true">{{ p.company[0] }}</span>
+            <button type="button" class="save" aria-pressed="false" aria-label="Save {{ p.title }} at {{ p.company }}"><svg class="i"><use href="#i-book"/></svg></button></div>
+          <div class="tags"><span class="tag">{{ p.mode }}</span><span class="tag">{{ p.level }}{% if p.min_years %}, {{ p.min_years }}+ years{% endif %}</span></div>
+        </div>
+        <div class="job-body">
+          <h3>{{ p.title }}</h3>
+          <p class="co">{{ p.company }}, {{ p.city }}</p>
+          <div class="fit"><b>{{ p.percent }}%</b><div class="bar" role="img" aria-label="{{ p.percent }} percent fit"><i data-w="{{ p.percent }}" style="width: {{ p.percent }}%"></i></div></div>
+          <button type="button" class="more" aria-expanded="false">Skills</button>
+          <div class="job-more" hidden>
+            <div class="lbl">You match</div>{% for s in p.matched_required %}<span class="chip good">{{ s }}</span>{% else %}<span class="hint">No required skills yet</span>{% endfor %}
+            {% if p.missing_required %}<div class="lbl">Still missing</div>{% for s in p.missing_required %}<span class="chip miss">{{ s }}</span>{% endfor %}{% endif %}
+          </div>
+        </div>
+      </article>
+    {% endfor %}
+    </div>
+  </div>
+  {% endif %}
+</section>

@@ -1,0 +1,15 @@
+Backend Data Engineer
+
+About Us
+We are Zenith Labs, a growing startup. Our stack includes Rust and Go in places.
+
+Requirements
+- 1+ years of experience building backend services
+- Bachelor's degree in Computer Science or related field
+- Strong Python and SQL
+- Experience with Flask or Django, REST APIs
+- Familiarity with Docker
+
+Nice to have
+- Kubernetes, AWS
+- Machine Learning basics

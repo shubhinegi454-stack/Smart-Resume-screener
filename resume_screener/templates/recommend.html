@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% set active = 'roles' %}
+{% block title %}Career suggestions{% endblock %}
+{% block topbar %}<label class="search"><svg class="i"><use href="#i-search"/></svg><input type="text" id="top-search" placeholder="Search openings" aria-label="Search openings"></label><span class="grow"></span>{% endblock %}
+{% block body %}
+<div class="report-head">
+  <div><h1>Career suggestions</h1><div class="meta"><span class="chip">{{ name }}</span><span class="chip plain">The name was not used in any matching</span></div></div>
+  <div class="actions"><button class="btn ghost small" id="print-btn" type="button"><svg class="i"><use href="#i-download"/></svg>Download report</button><a class="btn small" href="/#roles"><svg class="i"><use href="#i-plus"/></svg>New check</a></div>
+</div>
+<div class="card">{% include "_recs.html" %}</div>
+<section class="card" style="margin-top:18px">
+  <h2>What was read from the resume</h2>
+  <p class="hint">Compare this with the original. A missing skill usually means the skill list needs extending.</p>
+  <div>{% for s in parsed.skills %}<span class="chip">{{ s }}</span>{% else %}<span class="hint">No skills were recognised.</span>{% endfor %}</div>
+  <p class="hint" style="margin-top:10px">Removed before matching: {{ removed.college_mentions }} college mention(s), {{ removed.emails }} email(s), {{ removed.urls }} link(s), {{ removed.personal_lines }} personal-detail line(s).</p>
+</section>
+{% endblock %}
