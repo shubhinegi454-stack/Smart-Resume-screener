@@ -70,35 +70,7 @@ How It Works
 7. Candidate Insights: The system provides evaluation insights and relevant recommendations.
 8. Interview Preparation: Relevant interview questions are generated to assist the recruitment process.
 
-Installation and Setup
 
-1. Clone the Repository
-
-git clone https://github.com/shubhnegi54-stack/Smart-Resume-Screener.git
-
-2. Navigate to the Project Directory
-
-cd Smart-Resume-Screener/resume_screener
-
-3. Create a Virtual Environment
-
-python -m venv venv
-
-4. Activate the Environment
-
-For Windows:
-
-venv\Scripts\activate
-
-5. Install Dependencies
-
-pip install -r requirements.txt
-
-6. Run the Application
-
-python app.py
-
-Open the local application address displayed in your terminal.
 
 Project Objectives
 
